@@ -242,7 +242,7 @@
         "category"
       ],
       "signalDetails": {
-        "lexicalOverlap": 75,
+        "lexicalOverlap": 73,
         "overlapTokens": [
           "ai",
           "가족",
@@ -533,40 +533,40 @@
       "label": "「Zeon on Moltbook vol.1」은 「UAE Emergency News」의 핵심 문제와 맞닿는다"
     },
     {
-      "from": "post-159",
-      "to": "balaji-ghost-island-network-state",
-      "sourceTitle": "기본소득 이전에, 기본AI: 나누기 전에 만들 수 있어야 한다",
-      "targetTitle": "발라지가 국가를 만든 유령섬",
+      "from": "post-178",
+      "to": "kpop-fandom-digital-parliament",
+      "sourceTitle": "Pokemondev.com Harness Hackathon 후기",
+      "targetTitle": "K-POP 팬덤은 어떻게 디지털 의회가 되었나",
       "sourceCategory": "탐험",
       "targetCategory": "탐험",
-      "sourceEvidence": "진짜 생산자가 쓰는 도구는 Claude Max나 ChatGPT Pro 같은 월 100~200달러대의 상위 요금제다.",
-      "targetEvidence": "국가 안에 또 다른 국가가 자라나고 있는 것이다.",
+      "sourceEvidence": "통제된 환경, 명확한 신원인증, 공개된 규칙, 제한된 권한이 있다면 에이전트도 일종의 게이머가 될 수 있다는 가능성이다.",
+      "targetEvidence": "팬덤이라는 가장 감정적이고 인간적인 영역에서, 99%의 신뢰와 100%에 가까운 검증 가능성이 실제로 다른 세계를 만든다는 것을 보여주기 때문이다.",
       "signals": [
         "content",
         "category"
       ],
       "signalDetails": {
-        "lexicalOverlap": 52,
+        "lexicalOverlap": 53,
         "overlapTokens": [
-          "10",
-          "200",
-          "pr",
-          "개발",
-          "개발자",
-          "것이다",
-          "것처럼",
-          "공동",
-          "국가",
-          "국가가",
-          "국가의",
-          "까지"
+          "가능성",
+          "가능한",
+          "검증",
+          "것을",
+          "결과를",
+          "결국",
+          "경험",
+          "공개된",
+          "기억과",
+          "기존",
+          "누군가",
+          "말은"
         ],
         "titleOverlap": [],
         "sharedTags": [],
         "sharedConcepts": []
       },
       "type": "RESONATES",
-      "label": "「발라지가 국가를 만든 유령섬」은 「기본소득 이전에, 기본AI: 나누기 전에 만들 수 있어야 한다」의 핵심 문제와 맞닿는다"
+      "label": "「K-POP 팬덤은 어떻게 디지털 의회가 되었나」은 「Pokemondev.com Harness Hackathon 후기」의 핵심 문제와 맞닿는다"
     },
     {
       "from": "can-i-go-ethihad-airlines-iran-conflict",
@@ -779,7 +779,7 @@
         "category"
       ],
       "signalDetails": {
-        "lexicalOverlap": 46,
+        "lexicalOverlap": 45,
         "overlapTokens": [
           "100",
           "42",

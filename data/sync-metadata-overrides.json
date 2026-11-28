@@ -468,5 +468,19 @@
       "가족",
       "소설"
     ]
+  },
+  "236": {
+    "slug": "busan-science-high-class-cut-private-tutoring",
+    "title": "부산일과학고 1-2반 학생들은 왜 학원을 줄였는가",
+    "titleEn": "Why This Class Cut Tutoring",
+    "category": "탐험",
+    "depth": "deep",
+    "contentHash": "3517:2948670066",
+    "summary": "직접 만든 AI 공부 도구로 성적을 올리고 반 친구들의 학원까지 줄인 과학고 학생의 경험을 통해, 교육 격차와 학교의 역할을 묻는다.",
+    "tags": [
+      "AI",
+      "교육",
+      "Nitro"
+    ]
   }
 }

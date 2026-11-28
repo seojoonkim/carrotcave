@@ -1,4 +1,50 @@
 {
+  "busan-science-high-class-cut-private-tutoring": {
+    "primaryTopics": [
+      "exploration"
+    ],
+    "secondaryTopics": [
+      "depth-deep",
+      "tag-AI",
+      "tag-교육",
+      "tag-Nitro"
+    ],
+    "questions": [
+      "exploration-reading-question"
+    ],
+    "claims": [
+      {
+        "id": "busan-science-high-class-cut-private-tutoring-c1",
+        "text": "오늘 해시드의 에이전트 빌더 지원/투자 프로그램인 Nitro의 펠로우 송년회가 있었다.",
+        "stance": "asserts",
+        "evidence": "오늘 해시드의 에이전트 빌더 지원/투자 프로그램인 Nitro의 펠로우 송년회가 있었다."
+      }
+    ],
+    "entities": [],
+    "methods": [
+      "close-reading"
+    ],
+    "motifs": [
+      "AI",
+      "교육",
+      "Nitro"
+    ],
+    "readerPrerequisites": [],
+    "readerOutcomes": [
+      "exploration"
+    ],
+    "reviewStatus": "approved",
+    "provenance": {
+      "generator": "deterministic-candidate-pipeline",
+      "signals": [
+        "content",
+        "tags",
+        "category",
+        "relatedSlugs",
+        "legacy-relations"
+      ]
+    }
+  },
   "echoes-that-stay-warm": {
     "primaryTopics": [
       "fiction"
