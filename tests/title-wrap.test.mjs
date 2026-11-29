@@ -31,4 +31,6 @@ test('post title fills its lines instead of balancing them short', () => {
   const rule = readingEnd.match(/\.post-reader-article \.post-reader-header h1\{[^}]*\}/)[0];
   assert.match(rule, /text-wrap:pretty/);
   assert.doesNotMatch(rule, /text-wrap:balance/);
+  // The title uses the same column as the body (760px), not a narrower 680px box.
+  assert.match(rule, /max-width:none/);
 });
