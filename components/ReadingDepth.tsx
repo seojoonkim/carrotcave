@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { t, type Locale } from '@/lib/i18n';
 
 // Reading depth: every post a reader finishes (the end section comes into view) adds one hole.
@@ -24,17 +24,21 @@ export function depthOf(n: number) {
   return { floor, left: FLOOR_EVERY - inFloor || FLOOR_EVERY, pct: (inFloor / FLOOR_EVERY) * 100 };
 }
 
+const subscribeNever = () => () => {};
+
 export default function ReadingDepth({ slug, locale }: { slug: string; locale: Locale }) {
   const L = t(locale);
   const ref = useRef<HTMLDivElement>(null);
-  const [count, setCount] = useState<number | null>(null);
+  const [counted, setCount] = useState<number | null>(null);
+  // Already finished earlier: the stored count, read after hydration. -1 = not finished yet.
+  const already = useSyncExternalStore(subscribeNever, () => { const done = readSet(); return done.includes(slug) ? done.length : -1; }, () => -1);
+  const count = counted ?? (already >= 0 ? already : null);
   const [fresh, setFresh] = useState(false);
 
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    const done = readSet();
-    if (done.includes(slug)) { setCount(done.length); return; }
+    if (readSet().includes(slug)) return;
     const io = new IntersectionObserver((entries) => {
       if (!entries.some((e) => e.isIntersecting)) return;
       const now = readSet();

@@ -17,9 +17,9 @@ function loadI18n() {
     jsc: { parser: { syntax: 'typescript' }, target: 'es2020' },
     module: { type: 'commonjs' },
   });
-  const module = { exports: {} };
-  vm.runInNewContext(code, { module, exports: module.exports, require: () => ({}) });
-  return module.exports;
+  const cjs = { exports: {} };
+  vm.runInNewContext(code, { module: cjs, exports: cjs.exports, require: () => ({}) });
+  return cjs.exports;
 }
 const i18n = loadI18n();
 
@@ -34,12 +34,12 @@ function loadComponent() {
     },
     module: { type: 'commonjs' },
   });
-  const module = { exports: {} };
+  const cjs = { exports: {} };
   const Link = ({ href, children, ...props }) => React.createElement('a', { href, ...props }, children);
   const Image = ({ src, alt, fill, priority, ...props }) => React.createElement('img', { src, alt, ...props });
   vm.runInNewContext(code, {
-    module,
-    exports: module.exports,
+    module: cjs,
+    exports: cjs.exports,
     React,
     require(id) {
       if (id === 'next/link') return { __esModule: true, default: Link };
@@ -48,7 +48,7 @@ function loadComponent() {
       return {};
     },
   });
-  return module.exports.default;
+  return cjs.exports.default;
 }
 
 const CaveConstellation = loadComponent();

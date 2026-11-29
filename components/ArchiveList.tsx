@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
+import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from 'react';
 import CaveBuddy from './CaveBuddy';
 import { axisLabel, formatDate, t, type Locale } from '@/lib/i18n';
 import chartMedia from '@/data/chart-media.json';
@@ -90,6 +90,8 @@ function videoLabel(entry: ArchiveEntry, locale: Locale) {
   return entry.video.duration ? `${word}, ${entry.video.duration}` : word;
 }
 
+const subscribeNever = () => () => {};
+
 export default function ArchiveList({
   entries,
   storageKey,
@@ -114,17 +116,15 @@ export default function ArchiveList({
 }) {
   const L = t(locale);
   const F = FILTER_COPY[locale];
-  const [visible, setVisible] = useState(ARCHIVE_PAGE_SIZE);
+  const [expanded, setVisible] = useState(ARCHIVE_PAGE_SIZE);
+  // How far this reader had opened the list earlier in the tab (read after hydration, so server and first client render agree).
+  const saved = useSyncExternalStore(subscribeNever, () => Number(window.sessionStorage.getItem(`archive:${storageKey}`)) || 0, () => 0);
+  const visible = Math.max(expanded, saved > ARCHIVE_PAGE_SIZE ? Math.min(saved, entries.length) : 0);
   const [query, setQuery] = useState('');
   const [threadFilter, setThreadFilter] = useState<string | null>(null);
   const [revealFrom, setRevealFrom] = useState<number | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const moreRef = useRef<HTMLButtonElement>(null);
-
-  useEffect(() => {
-    const saved = Number(window.sessionStorage.getItem(`archive:${storageKey}`));
-    if (Number.isFinite(saved) && saved > ARCHIVE_PAGE_SIZE) setVisible(Math.min(saved, entries.length));
-  }, [storageKey, entries.length]);
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -163,7 +163,7 @@ export default function ArchiveList({
   const rows = showFeatured ? entries.slice(1) : pool;
   const isMatch = (key: string) => (matches ? matches.has(key) : true);
   const limit = searching ? Number.POSITIVE_INFINITY : Math.max(0, visible - (showFeatured ? 1 : 0));
-  let shown = 0;
+  const shown = searching ? rows.filter((entry) => isMatch(entry.key)).length : Math.min(rows.length, limit);
 
   const showMore = () => {
     const next = Math.min(visible + ARCHIVE_PAGE_SIZE, entries.length);
@@ -257,7 +257,6 @@ export default function ArchiveList({
       <ol className="archive-list">
         {rows.map((entry, index) => {
           const hidden = searching ? !isMatch(entry.key) : index >= limit;
-          if (!hidden) shown += 1;
           const reveal = !searching && revealFrom !== null && index >= revealFrom && index < limit;
           return (
             <li

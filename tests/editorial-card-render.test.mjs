@@ -20,14 +20,16 @@ const { code } = transformSync(source, {
   module: { type: 'commonjs' },
 });
 
-const module = { exports: {} };
+const cjs = { exports: {} };
+function LinkStub({ children, ...props }) { return React.createElement('a', props, children); }
+function ImageStub({ priority, width, height, sizes, ...props }) { return React.createElement('img', props); }
 const localRequire = (id) => {
-  if (id === 'next/link') return ({ children, ...props }) => React.createElement('a', props, children);
-  if (id === 'next/image') return ({ priority, width, height, sizes, ...props }) => React.createElement('img', props);
+  if (id === 'next/link') return LinkStub;
+  if (id === 'next/image') return ImageStub;
   return require(id);
 };
-vm.runInNewContext(code, { module, exports: module.exports, require: localRequire, React }, { filename: 'EditorialCard.js' });
-const EditorialCard = module.exports.default;
+vm.runInNewContext(code, { module: cjs, exports: cjs.exports, require: localRequire, React }, { filename: 'EditorialCard.js' });
+const EditorialCard = cjs.exports.default;
 
 const render = (props) => renderToStaticMarkup(React.createElement(EditorialCard, {
   href: '/entry',

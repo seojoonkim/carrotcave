@@ -1,6 +1,6 @@
 'use client';
 import { usePathname } from 'next/navigation';
-import { useEffect, useState } from 'react';
+import { useSyncExternalStore } from 'react';
 import { AXIS_FROM_SLUG, AXIS_SLUG, swapLocalePath, type Locale } from '@/lib/i18n';
 
 /** Map ?section= between languages: 탐험 ⇄ explore. */
@@ -15,13 +15,15 @@ function swapQuery(search: string, to: Locale) {
   return q ? `?${q}` : '';
 }
 
+const subscribeNever = () => () => {};
+
 // KO / EN switch: in the header on home/list pages, on the article meta line on reading pages. Each language keeps its own URL (/posts/x ⇄ /en/posts/x),
 // so links, search engines and shares always land on one language.
 export default function LangToggle({ locale, variant = 'header' }: { locale: Locale; variant?: 'header' | 'inline' }) {
   const pathname = usePathname() || '/';
   const pair = swapLocalePath(pathname);
-  const [search, setSearch] = useState('');
-  useEffect(() => { setSearch(window.location.search); }, [pathname]);
+  // Read after hydration (the server never sees the query), re-read on every render so a path change picks up the new query.
+  const search = useSyncExternalStore(subscribeNever, () => window.location.search, () => '');
   const href = (to: Locale) => `${pair[to]}${swapQuery(search, to)}`;
   return (
     <nav className={variant === 'inline' ? 'cc-lang cc-lang--inline' : 'cc-lang'} aria-label={locale === 'en' ? 'Language' : '언어 선택'}>

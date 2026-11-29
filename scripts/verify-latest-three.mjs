@@ -10,9 +10,9 @@ const output = process.env.PROOF_PATH || 'docs/eval/latest-three-source.json';
 const hash = value => createHash('sha256').update(value).digest('hex');
 const norm = value => value.replace(/\s+/g, ' ').trim();
 const { code } = transformSync(readFileSync('data/posts.ts', 'utf8'), { filename: 'posts.ts', jsc: { parser: { syntax: 'typescript' }, target: 'es2020' }, module: { type: 'commonjs' } });
-const module = { exports: {} };
-vm.runInNewContext(code, { module, exports: module.exports });
-const posts = module.exports.posts;
+const cjs = { exports: {} };
+vm.runInNewContext(code, { module: cjs, exports: cjs.exports });
+const posts = cjs.exports.posts;
 const browser = await chromium.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true });
 try {
   const page = await browser.newPage();

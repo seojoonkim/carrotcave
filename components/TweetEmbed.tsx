@@ -13,18 +13,22 @@ interface TweetData {
   media?: { url: string; type: string; thumbnail_url?: string }[];
 }
 
+const TWEET_URL = /(?:twitter\.com|x\.com)\/([^/]+)\/status\/(\d+)/;
+
 export default function TweetEmbed({ url }: { url: string }) {
   const [tweet, setTweet] = useState<TweetData | null>(null);
-  const [error, setError] = useState(false);
+  const [failed, setError] = useState(false);
   const fetched = useRef(false);
+  const match = url.match(TWEET_URL);
+  const error = failed || !match;
 
   useEffect(() => {
     if (fetched.current) return;
     fetched.current = true;
 
-    const match = url.match(/(?:twitter\.com|x\.com)\/([^/]+)\/status\/(\d+)/);
-    if (!match) { setError(true); return; }
-    const [, user, id] = match;
+    const found = url.match(TWEET_URL);
+    if (!found) return;
+    const [, user, id] = found;
 
     fetch(`https://api.fxtwitter.com/${user}/status/${id}`)
       .then(r => r.json())
@@ -39,7 +43,7 @@ export default function TweetEmbed({ url }: { url: string }) {
           date: t.created_at || '',
           likes: t.likes || 0,
           retweets: t.retweets || 0,
-          media: t.media?.all?.map((m: any) => ({
+          media: t.media?.all?.map((m: { url?: string; thumbnail_url?: string; type: string }) => ({
             url: id === '2095975490708291948' && m.type === 'video' ? '/media/msg-210-v0.mp4' : (m.url || m.thumbnail_url),
             thumbnail_url: m.thumbnail_url,
             type: m.type,
