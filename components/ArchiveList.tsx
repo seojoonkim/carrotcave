@@ -6,6 +6,7 @@ import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNod
 import CaveBuddy from './CaveBuddy';
 import { axisLabel, formatDate, t, type Locale } from '@/lib/i18n';
 import chartMedia from '@/data/chart-media.json';
+import { noBreakTitle } from '@/lib/no-break-title';
 
 /** Charts and document screenshots are shown whole, never cropped (data/chart-media.json). */
 const CHART_MEDIA = new Set(Object.keys(chartMedia.media));
@@ -185,7 +186,7 @@ export default function ArchiveList({
             <ArchiveThumb entry={lead} priority sizes="(max-width: 900px) 100vw, 640px" />
             <span className="archive-lead__copy">
               <ArchiveMeta axis={lead.axis} date={lead.date} locale={locale} />
-              <h2>{lead.title}{lead.video && <span className="sr-only">, {videoLabel(lead, locale)}</span>}</h2>
+              <h2>{noBreakTitle(lead.title)}{lead.video && <span className="sr-only">, {videoLabel(lead, locale)}</span>}</h2>
               {lead.byline && <span className="archive-byline">{lead.byline}</span>}
               {lead.summary && <span className="archive-lead__summary">{lead.summary}</span>}
             </span>
@@ -270,7 +271,7 @@ export default function ArchiveList({
                 <ArchiveThumb entry={entry} priority={false} sizes="(max-width: 900px) 112px, 208px" />
                 <span className="archive-row__copy">
                   <ArchiveMeta axis={entry.axis} date={entry.date} locale={locale} />
-                  <h2>{entry.title}{entry.video && <span className="sr-only">, {videoLabel(entry, locale)}</span>}</h2>
+                  <h2>{noBreakTitle(entry.title)}{entry.video && <span className="sr-only">, {videoLabel(entry, locale)}</span>}</h2>
                   {entry.byline && <span className="archive-byline">{entry.byline}</span>}
                   {entry.summary && <span className="archive-row__summary">{entry.summary}</span>}
                 </span>

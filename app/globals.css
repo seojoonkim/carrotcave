@@ -1294,7 +1294,7 @@ html:has(.cc-lang__item:active)::view-transition-old(root),html:has(.cc-lang__it
 /* Lead card 4:6 (2026-10-10 Simon: image 4 : text 6, text a little bigger, tighter middle gap) */
 @media(min-width:901px){
   .archive-lead{grid-template-columns:minmax(0,4fr) minmax(0,6fr);column-gap:40px}
-  .archive-lead h2{font-size:36px}
+  .archive-lead h2{font-size:34px}
   .archive-lead__summary{font-size:18px;max-width:none}
 }
 /* Mobile thread readability (2026-10-10 Simon: "모바일에서 조금만 더 가독성 좋게 줄간격 등 조절하자")
@@ -1394,3 +1394,5 @@ html:has(.cc-lang__item:active)::view-transition-old(root),html:has(.cc-lang__it
 .cc-footer__still{color:var(--leaf-pop);opacity:.85}
 .cc-footer__still::before{content:"· ";color:var(--muted)}
 @media(max-width:520px){.cc-footer__copy p.cc-footer__status{font-size:11px}.ccx-qbtn__q::before{display:none}}
+/* Hyphenated title tokens ("1-2반", "GPT-5") stay on one line; see lib/no-break-title.tsx (2026-11-29). */
+.cc-nb{white-space:nowrap}

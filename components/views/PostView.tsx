@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { noBreakTitle } from '@/lib/no-break-title';
 import { isValidElement, type ReactNode } from 'react';
 import Image from 'next/image';
 import { archiveImageUrl } from '@/lib/social-metadata';
@@ -376,7 +377,7 @@ export default function PostView({ post: source, locale }: { post: Post; locale:
       <article className="post-reader-article" data-mood={axisMood[post.category as keyof typeof axisMood] ?? 'all'}>
         <header className="post-reader-header">
           <h1>
-            {post.title}
+            {noBreakTitle(post.title)}
           </h1>
           <div className="post-reader-meta">
             <span className="post-reader-meta__axis">{axisName}</span>

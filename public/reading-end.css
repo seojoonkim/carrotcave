@@ -193,7 +193,7 @@
 
 /* ── Post top polish (2026-10-06): title, meta, lead image, first paragraph ── */
 .post-reader-article .post-reader-header{margin-bottom:32px}
-.post-reader-article .post-reader-header h1{max-width:680px;margin:0 0 16px;line-height:1.2;word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}
+.post-reader-article .post-reader-header h1{max-width:680px;margin:0 0 16px;line-height:1.2;word-break:keep-all;overflow-wrap:break-word;text-wrap:pretty}
 .post-reader-article .post-reader-meta{gap:10px;color:var(--re-ink-3,#959bb2);font-size:13px}
 .post-reader-article .post-reader-meta__axis{font-size:13px}
 .post-reader-article > .post-media-grid,.post-reader-article > .post-gallery,.post-reader-article > .post-media-videos{margin-bottom:48px}
