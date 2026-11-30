@@ -1,8 +1,42 @@
 {
-  "checkedAt": "2026-11-14T07:19:58.594Z",
+  "checkedAt": "2026-11-30T16:24:53.293Z",
   "source": "https://t.me/s/carrotcave",
   "base": null,
   "items": [
+    {
+      "id": 236,
+      "title": "부산일과학고 1-2반 학생들은 왜 학원을 줄였는가",
+      "slug": "busan-science-high-class-cut-private-tutoring",
+      "date": "2026-11-28",
+      "sourceDatetime": "2026-11-28T14:24:18+00:00",
+      "sourceUrl": "https://t.me/carrotcave/236",
+      "bodySha256Normalized": "3d45bd841413defb92ba1f026c83d01cfd079ad56e2d10df225f61e8f39c5816",
+      "status": "source-local-match",
+      "media": [
+        "/media/msg-236-0.jpg"
+      ],
+      "canonical": {
+        "/": "error:fetch failed",
+        "/en": 200
+      }
+    },
+    {
+      "id": 235,
+      "title": "식지 않는 메아리",
+      "slug": "echoes-that-stay-warm",
+      "date": "2026-11-15",
+      "sourceDatetime": "2026-11-15T05:36:01+00:00",
+      "sourceUrl": "https://t.me/carrotcave/235",
+      "bodySha256Normalized": "037cce2d0a6dcbadeac2c6943e61b5adcab5d7449d5fe1594f24438acc73c529",
+      "status": "source-local-match",
+      "media": [
+        "/media/msg-235-0.jpg"
+      ],
+      "canonical": {
+        "/": 200,
+        "/en": 200
+      }
+    },
     {
       "id": 234,
       "title": "벗을 수 없는 지능을 어떻게 시험할 것인가",
@@ -16,40 +50,6 @@
         "/media/msg-234-0.jpg"
       ],
       "canonical": {
-        "/": 404,
-        "/en": 404
-      }
-    },
-    {
-      "id": 233,
-      "title": "두 번째 랩에는 무전이 필요하다: Nitro Seoul 2026 2기를 시작하며",
-      "slug": "nitro-seoul-second-lap-needs-team-radio",
-      "date": "2026-10-22",
-      "sourceDatetime": "2026-10-21T19:03:37+00:00",
-      "sourceUrl": "https://t.me/carrotcave/233",
-      "bodySha256Normalized": "9e6bc6c1a1cc0a1f92eda015b54aaaa7e17af73c087adaefd926246d1d3d9af5",
-      "status": "source-local-match",
-      "media": [
-        "/media/msg-233-0.jpg"
-      ],
-      "canonical": {
-        "/": 200,
-        "/en": 200
-      }
-    },
-    {
-      "id": 232,
-      "title": "지능의 유통기한",
-      "slug": "intelligence-expiration-date",
-      "date": "2026-10-18",
-      "sourceDatetime": "2026-10-17T20:50:43+00:00",
-      "sourceUrl": "https://t.me/carrotcave/232",
-      "bodySha256Normalized": "705f9ce8f199e77e325c456b827627eedc6489085d3fccdb85ade43acb6eacc3",
-      "status": "source-local-match",
-      "media": [
-        "/media/msg-232-0.jpg"
-      ],
-      "canonical": {
         "/": 200,
         "/en": 200
       }
@@ -57,7 +57,6 @@
   ],
   "viewports": [],
   "needsDeploy": [
-    "#234 https://carrotcave.com/posts/how-to-test-intelligence-we-cannot-remove → 404",
-    "#234 https://carrotcave.com/en/posts/how-to-test-intelligence-we-cannot-remove → 404"
+    "#236 https://carrotcave.com/posts/busan-science-high-class-cut-private-tutoring → error:fetch failed"
   ]
 }

@@ -1,36 +1,19 @@
 {
-  "checkedAt": "2026-10-22T08:32:20.710Z",
+  "checkedAt": "2026-11-30T16:26:13.079Z",
   "source": "https://t.me/s/carrotcave",
   "base": "http://127.0.0.1:3187",
   "items": [
     {
-      "id": 233,
-      "title": "두 번째 랩에는 무전이 필요하다: Nitro Seoul 2026 2기를 시작하며",
-      "slug": "nitro-seoul-second-lap-needs-team-radio",
-      "date": "2026-10-22",
-      "sourceDatetime": "2026-10-21T19:03:37+00:00",
-      "sourceUrl": "https://t.me/carrotcave/233",
-      "bodySha256Normalized": "9e6bc6c1a1cc0a1f92eda015b54aaaa7e17af73c087adaefd926246d1d3d9af5",
+      "id": 236,
+      "title": "부산일과학고 1-2반 학생들은 왜 학원을 줄였는가",
+      "slug": "busan-science-high-class-cut-private-tutoring",
+      "date": "2026-11-28",
+      "sourceDatetime": "2026-11-28T14:24:18+00:00",
+      "sourceUrl": "https://t.me/carrotcave/236",
+      "bodySha256Normalized": "3d45bd841413defb92ba1f026c83d01cfd079ad56e2d10df225f61e8f39c5816",
       "status": "live-verified",
       "media": [
-        "/media/msg-233-0.jpg"
-      ],
-      "canonical": {
-        "/": 404,
-        "/en": 404
-      }
-    },
-    {
-      "id": 232,
-      "title": "지능의 유통기한",
-      "slug": "intelligence-expiration-date",
-      "date": "2026-10-18",
-      "sourceDatetime": "2026-10-17T20:50:43+00:00",
-      "sourceUrl": "https://t.me/carrotcave/232",
-      "bodySha256Normalized": "705f9ce8f199e77e325c456b827627eedc6489085d3fccdb85ade43acb6eacc3",
-      "status": "live-verified",
-      "media": [
-        "/media/msg-232-0.jpg"
+        "/media/msg-236-0.jpg"
       ],
       "canonical": {
         "/": 200,
@@ -38,23 +21,33 @@
       }
     },
     {
-      "id": 224,
-      "title": "ETHval v1.0 메이저 업데이트: 이더리움의 적정가치, 계산에서 검증으로",
-      "slug": "ethval-v1-valuation-from-calculation-to-validation",
-      "date": "2026-10-17",
-      "sourceDatetime": "2026-10-17T13:35:13+00:00",
-      "sourceUrl": "https://t.me/carrotcave/224",
-      "bodySha256Normalized": "ab0aba79f031e79629c8e7fe15e003647bcc58aba88bee9fa9ff96d9dabce554",
+      "id": 235,
+      "title": "식지 않는 메아리",
+      "slug": "echoes-that-stay-warm",
+      "date": "2026-11-15",
+      "sourceDatetime": "2026-11-15T05:36:01+00:00",
+      "sourceUrl": "https://t.me/carrotcave/235",
+      "bodySha256Normalized": "037cce2d0a6dcbadeac2c6943e61b5adcab5d7449d5fe1594f24438acc73c529",
       "status": "live-verified",
       "media": [
-        "/media/msg-224-0.jpg",
-        "/media/msg-224-1.jpg",
-        "/media/msg-224-2.jpg",
-        "/media/msg-224-3.jpg",
-        "/media/msg-224-4.jpg",
-        "/media/msg-224-5.jpg",
-        "/media/msg-224-6.jpg",
-        "/media/msg-224-7.jpg"
+        "/media/msg-235-0.jpg"
+      ],
+      "canonical": {
+        "/": 200,
+        "/en": 200
+      }
+    },
+    {
+      "id": 234,
+      "title": "벗을 수 없는 지능을 어떻게 시험할 것인가",
+      "slug": "how-to-test-intelligence-we-cannot-remove",
+      "date": "2026-11-13",
+      "sourceDatetime": "2026-11-13T05:57:44+00:00",
+      "sourceUrl": "https://t.me/carrotcave/234",
+      "bodySha256Normalized": "eb75ece58bc5804e43cd5a1fff3822db40532ed5787c6f8458342458bcb74904",
+      "status": "live-verified",
+      "media": [
+        "/media/msg-234-0.jpg"
       ],
       "canonical": {
         "/": 200,
@@ -67,37 +60,42 @@
       "width": 390,
       "pages": [
         {
-          "id": 233,
+          "id": 236,
           "status": 200,
-          "proseParagraphsVerified": 25,
-          "bodySha256": "0e6c0a27e5dada659b6cad917f18f2f3410c2190eb249504d58daa8fadbb3a79",
+          "proseParagraphsVerified": 18,
+          "bodySha256": "fedeb55db44393403ea87072e29c5cc3f11c4b743d77ef5c617ac15d897fde9a",
           "images": [
             {
-              "src": "/media/msg-233-0.jpg",
+              "src": "/media/msg-236-0.jpg",
               "loaded": true
             }
           ],
           "overflow": false
         },
         {
-          "id": 232,
+          "id": 235,
           "status": 200,
-          "proseParagraphsVerified": 22,
-          "bodySha256": "705f9ce8f199e77e325c456b827627eedc6489085d3fccdb85ade43acb6eacc3",
+          "proseParagraphsVerified": 83,
+          "bodySha256": "af3836ecd49e17ec67c09b0983bd9b38a3cb9a2afb17b763833c02b28c5035e8",
           "images": [
             {
-              "src": "/media/msg-232-0.jpg",
+              "src": "/media/msg-235-0.jpg",
               "loaded": true
             }
           ],
           "overflow": false
         },
         {
-          "id": 224,
+          "id": 234,
           "status": 200,
-          "proseParagraphsVerified": 37,
-          "bodySha256": "4b212239810264286b9ec062827e2e09125504fe82504ec342f159f4fb022898",
-          "images": [],
+          "proseParagraphsVerified": 15,
+          "bodySha256": "3dd693135b20c9919d022a1cfae0661bcd9cd2431d7cbdca0de570fadc7353a2",
+          "images": [
+            {
+              "src": "/media/msg-234-0.jpg",
+              "loaded": true
+            }
+          ],
           "overflow": false
         }
       ]
@@ -106,107 +104,67 @@
       "width": 1280,
       "pages": [
         {
-          "id": 233,
+          "id": 236,
           "status": 200,
-          "proseParagraphsVerified": 25,
-          "bodySha256": "714fa1101c48b92653cb5922b23f1911d08606b841b921ca8a35e8ad1bfc8aae",
+          "proseParagraphsVerified": 18,
+          "bodySha256": "fedeb55db44393403ea87072e29c5cc3f11c4b743d77ef5c617ac15d897fde9a",
           "images": [
             {
-              "src": "/media/msg-233-0.jpg",
+              "src": "/media/msg-236-0.jpg",
               "loaded": true
             }
           ],
           "overflow": false
         },
         {
-          "id": 232,
+          "id": 235,
           "status": 200,
-          "proseParagraphsVerified": 22,
-          "bodySha256": "705f9ce8f199e77e325c456b827627eedc6489085d3fccdb85ade43acb6eacc3",
+          "proseParagraphsVerified": 83,
+          "bodySha256": "af3836ecd49e17ec67c09b0983bd9b38a3cb9a2afb17b763833c02b28c5035e8",
           "images": [
             {
-              "src": "/media/msg-232-0.jpg",
+              "src": "/media/msg-235-0.jpg",
               "loaded": true
             }
           ],
           "overflow": false
         },
         {
-          "id": 224,
+          "id": 234,
           "status": 200,
-          "proseParagraphsVerified": 37,
-          "bodySha256": "f5436375a2db06f03b3d87dc29bfc2258a18a5dbdaa9bb910b2b07bcc9f8da29",
-          "images": [],
+          "proseParagraphsVerified": 15,
+          "bodySha256": "3dd693135b20c9919d022a1cfae0661bcd9cd2431d7cbdca0de570fadc7353a2",
+          "images": [
+            {
+              "src": "/media/msg-234-0.jpg",
+              "loaded": true
+            }
+          ],
           "overflow": false
         }
       ]
     }
   ],
-  "needsDeploy": [
-    "#233 https://carrotcave.com/posts/nitro-seoul-second-lap-needs-team-radio → 404",
-    "#233 https://carrotcave.com/en/posts/nitro-seoul-second-lap-needs-team-radio → 404"
-  ],
+  "needsDeploy": [],
   "pageErrors": [],
   "assets": [
     {
-      "path": "/media/msg-233-0.jpg",
+      "path": "/media/msg-236-0.jpg",
       "status": 200,
-      "sha256": "bc579329bcc3c0b2a90a1f3a39793ddd5992eef9d89fce31ba545781f0edc1e0",
-      "bytes": 83913
+      "sha256": "72f4c04b7cea54fb4a3b1434e47422d5e00d8d66e16e32baa0132d001f61b308",
+      "bytes": 94612
     },
     {
-      "path": "/media/msg-232-0.jpg",
+      "path": "/media/msg-235-0.jpg",
       "status": 200,
-      "sha256": "e97fa7816961f7c0fcf9b817eb07d1edb5683e72c7b7660a035d4e6dd8020e3a",
-      "bytes": 57980
+      "sha256": "c23f0847739d623cc3fd73a7f68ede7bbb1cc6da1e7e99c0092dc3c205e1ee9f",
+      "bytes": 82120
     },
     {
-      "path": "/media/msg-224-0.jpg",
+      "path": "/media/msg-234-0.jpg",
       "status": 200,
-      "sha256": "6db7d87462d76ed47dbe88881973f5584f1d839bf867a173a59e225ea8374f54",
-      "bytes": 44847
-    },
-    {
-      "path": "/media/msg-224-1.jpg",
-      "status": 200,
-      "sha256": "e9dcfd1d9879472a654533ea81cb27599a0166a3b90858e55cb47a869933f918",
-      "bytes": 52762
-    },
-    {
-      "path": "/media/msg-224-2.jpg",
-      "status": 200,
-      "sha256": "6f944bdcbdf20941112856d2315ed488a2bada6db092fb27b0207eb9ee8f9412",
-      "bytes": 52687
-    },
-    {
-      "path": "/media/msg-224-3.jpg",
-      "status": 200,
-      "sha256": "faa8bc568409223141bf8cb6516bf83f3f18a092f456e69b551935975fcc7b54",
-      "bytes": 56132
-    },
-    {
-      "path": "/media/msg-224-4.jpg",
-      "status": 200,
-      "sha256": "f2da256aa051cf0fb2806ff17f3cc0dedaa187a2c34400ce8d48205432e786d4",
-      "bytes": 55656
-    },
-    {
-      "path": "/media/msg-224-5.jpg",
-      "status": 200,
-      "sha256": "f51c9715245c9e82feec00b6541a3bfa1ada706953eb47bb7b71d0c5fb9db255",
-      "bytes": 52691
-    },
-    {
-      "path": "/media/msg-224-6.jpg",
-      "status": 200,
-      "sha256": "f8d385910f4d3a836eed6903b7478d275151125ce669b86d4f0c8ab35d983f1f",
-      "bytes": 46407
-    },
-    {
-      "path": "/media/msg-224-7.jpg",
-      "status": 200,
-      "sha256": "422c5c8668835d34d3050f7e139e51f203e4253f1fa8595ac48495e95e349825",
-      "bytes": 67288
+      "sha256": "d8f67cb1cbb3379437e5417de8bb9e9476c564880572617ae41f71ab82ae2045",
+      "bytes": 62825
     }
   ]
 }
