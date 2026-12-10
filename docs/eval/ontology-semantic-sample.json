@@ -533,42 +533,6 @@
       "label": "「Zeon on Moltbook vol.1」은 「UAE Emergency News」의 핵심 문제와 맞닿는다"
     },
     {
-      "from": "post-178",
-      "to": "kpop-fandom-digital-parliament",
-      "sourceTitle": "Pokemondev.com Harness Hackathon 후기",
-      "targetTitle": "K-POP 팬덤은 어떻게 디지털 의회가 되었나",
-      "sourceCategory": "탐험",
-      "targetCategory": "탐험",
-      "sourceEvidence": "통제된 환경, 명확한 신원인증, 공개된 규칙, 제한된 권한이 있다면 에이전트도 일종의 게이머가 될 수 있다는 가능성이다.",
-      "targetEvidence": "팬덤이라는 가장 감정적이고 인간적인 영역에서, 99%의 신뢰와 100%에 가까운 검증 가능성이 실제로 다른 세계를 만든다는 것을 보여주기 때문이다.",
-      "signals": [
-        "content",
-        "category"
-      ],
-      "signalDetails": {
-        "lexicalOverlap": 53,
-        "overlapTokens": [
-          "가능성",
-          "가능한",
-          "검증",
-          "것을",
-          "결과를",
-          "결국",
-          "경험",
-          "공개된",
-          "기억과",
-          "기존",
-          "누군가",
-          "말은"
-        ],
-        "titleOverlap": [],
-        "sharedTags": [],
-        "sharedConcepts": []
-      },
-      "type": "RESONATES",
-      "label": "「K-POP 팬덤은 어떻게 디지털 의회가 되었나」은 「Pokemondev.com Harness Hackathon 후기」의 핵심 문제와 맞닿는다"
-    },
-    {
       "from": "can-i-go-ethihad-airlines-iran-conflict",
       "to": "uae-emergency-news-telegram-channel",
       "sourceTitle": "갈 수 있을까",
@@ -921,6 +885,48 @@
       },
       "type": "REFRAMES",
       "label": "「메신저의 새로운 전쟁터, B2A 시장이 열렸다」은 「AgentLinter 개발기」의 주제를 다른 맥락에서 다시 바라본다"
+    },
+    {
+      "from": "echoes-that-stay-warm",
+      "to": "thank-you-mirror",
+      "sourceTitle": "식지 않는 메아리",
+      "targetTitle": "고마워요",
+      "sourceCategory": "소설",
+      "targetCategory": "소설",
+      "sourceEvidence": "1인실은 4,100달러다.",
+      "targetEvidence": "그의 트위터 팔로워는 100만을 돌파했다.",
+      "signals": [
+        "content",
+        "tags",
+        "category"
+      ],
+      "signalDetails": {
+        "lexicalOverlap": 44,
+        "overlapTokens": [
+          "10",
+          "100",
+          "ai",
+          "거짓말",
+          "그날",
+          "그런",
+          "글을",
+          "나를",
+          "났다",
+          "너는",
+          "넘게",
+          "다음"
+        ],
+        "titleOverlap": [
+          "않는"
+        ],
+        "sharedTags": [
+          "AI",
+          "소설"
+        ],
+        "sharedConcepts": []
+      },
+      "type": "REFRAMES",
+      "label": "「고마워요」은 「식지 않는 메아리」의 주제를 다른 맥락에서 다시 바라본다"
     }
   ]
 }

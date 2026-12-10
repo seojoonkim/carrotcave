@@ -1,4 +1,50 @@
 {
+  "when-the-fog-lifts-islands-become-ranges": {
+    "primaryTopics": [
+      "exploration"
+    ],
+    "secondaryTopics": [
+      "depth-deep",
+      "tag-AI",
+      "tag-수학",
+      "tag-검증"
+    ],
+    "questions": [
+      "exploration-reading-question"
+    ],
+    "claims": [
+      {
+        "id": "when-the-fog-lifts-islands-become-ranges-c1",
+        "text": "12월 8일 아침, 앤트로픽에서 일하는 수학자 레벤트 알푀게가 짧은 글 하나를 올렸다.",
+        "stance": "asserts",
+        "evidence": "12월 8일 아침, 앤트로픽에서 일하는 수학자 레벤트 알푀게가 짧은 글 하나를 올렸다."
+      }
+    ],
+    "entities": [],
+    "methods": [
+      "close-reading"
+    ],
+    "motifs": [
+      "AI",
+      "수학",
+      "검증"
+    ],
+    "readerPrerequisites": [],
+    "readerOutcomes": [
+      "exploration"
+    ],
+    "reviewStatus": "approved",
+    "provenance": {
+      "generator": "deterministic-candidate-pipeline",
+      "signals": [
+        "content",
+        "tags",
+        "category",
+        "relatedSlugs",
+        "legacy-relations"
+      ]
+    }
+  },
   "busan-science-high-class-cut-private-tutoring": {
     "primaryTopics": [
       "exploration"

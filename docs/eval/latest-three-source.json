@@ -1,8 +1,25 @@
 {
-  "checkedAt": "2026-11-30T16:24:53.293Z",
+  "checkedAt": "2026-12-10T05:56:35.533Z",
   "source": "https://t.me/s/carrotcave",
   "base": null,
   "items": [
+    {
+      "id": 237,
+      "title": "안개가 걷히면 섬들은 산맥이 된다",
+      "slug": "when-the-fog-lifts-islands-become-ranges",
+      "date": "2026-12-10",
+      "sourceDatetime": "2026-12-10T03:40:31+00:00",
+      "sourceUrl": "https://t.me/carrotcave/237",
+      "bodySha256Normalized": "f90de9f6a08dca509ddb1f95282ce60957ca966c7c515b61616f7a8078103f7e",
+      "status": "source-local-match",
+      "media": [
+        "/media/msg-237-0.jpg"
+      ],
+      "canonical": {
+        "/": 404,
+        "/en": 404
+      }
+    },
     {
       "id": 236,
       "title": "부산일과학고 1-2반 학생들은 왜 학원을 줄였는가",
@@ -16,7 +33,7 @@
         "/media/msg-236-0.jpg"
       ],
       "canonical": {
-        "/": "error:fetch failed",
+        "/": 200,
         "/en": 200
       }
     },
@@ -36,27 +53,11 @@
         "/": 200,
         "/en": 200
       }
-    },
-    {
-      "id": 234,
-      "title": "벗을 수 없는 지능을 어떻게 시험할 것인가",
-      "slug": "how-to-test-intelligence-we-cannot-remove",
-      "date": "2026-11-13",
-      "sourceDatetime": "2026-11-13T05:57:44+00:00",
-      "sourceUrl": "https://t.me/carrotcave/234",
-      "bodySha256Normalized": "eb75ece58bc5804e43cd5a1fff3822db40532ed5787c6f8458342458bcb74904",
-      "status": "source-local-match",
-      "media": [
-        "/media/msg-234-0.jpg"
-      ],
-      "canonical": {
-        "/": 200,
-        "/en": 200
-      }
     }
   ],
   "viewports": [],
   "needsDeploy": [
-    "#236 https://carrotcave.com/posts/busan-science-high-class-cut-private-tutoring → error:fetch failed"
+    "#237 https://carrotcave.com/posts/when-the-fog-lifts-islands-become-ranges → 404",
+    "#237 https://carrotcave.com/en/posts/when-the-fog-lifts-islands-become-ranges → 404"
   ]
 }

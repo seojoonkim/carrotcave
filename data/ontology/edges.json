@@ -1,5 +1,134 @@
 [
   {
+    "from": "when-the-fog-lifts-islands-become-ranges",
+    "to": "agentic-org",
+    "type": "APPLIES",
+    "strength": 0.5247,
+    "sourceClaimId": "when-the-fog-lifts-islands-become-ranges-c1",
+    "sourceEvidence": "AI가 지식을 높이 쌓을수록 사람은 따라가지 못하고 점점 멀어질 것이라고 생각해 왔기 때문이다.",
+    "targetEvidence": "결정을 많이 해서가 아니라, 모든 정보가 소수의 사람에게 수렴하기 때문이다.",
+    "label": "「AI 에이전트와 함께 20명이 1000명처럼 일하는 조직 만들기」은 「안개가 걷히면 섬들은 산맥이 된다」의 원리를 구체적인 구축 과정에 적용한다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "tags"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 21,
+      "overlapTokens": [
+        "20",
+        "ai",
+        "ai가",
+        "ai는",
+        "com",
+        "대신",
+        "때문",
+        "많이",
+        "모든",
+        "사람이",
+        "쓰는",
+        "아니라"
+      ],
+      "titleOverlap": [
+        "20",
+        "ai",
+        "일하는"
+      ],
+      "sharedTags": [
+        "AI"
+      ],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+tags;sourceCategory=탐험;targetCategory=빌딩;sourceDepth=deep;targetDepth=mid;dateDirection=older;lexicalOverlap=21;titleOverlap=3;challengeSignal=false",
+    "status": "approved"
+  },
+  {
+    "from": "when-the-fog-lifts-islands-become-ranges",
+    "to": "vibe-coding-ai-decentralization",
+    "type": "REFRAMES",
+    "strength": 0.5186,
+    "sourceClaimId": "when-the-fog-lifts-islands-become-ranges-c1",
+    "sourceEvidence": "정수를 더 깊이 이해하는 AI는 지금껏 믿어 온 암호를 흔들 수도 있다.",
+    "targetEvidence": "a16z 파트너 Martin Casado는 세계 최대 CRM 회사의 투자자이면서, 자기가 투자한 바로 그 회사의 제품 대신 AI로 자기만의 CRM을 만들어 쓰고 있다.",
+    "label": "「내가 세우지 않은 벽 위에 서서」은 「안개가 걷히면 섬들은 산맥이 된다」의 주제를 다른 맥락에서 다시 바라본다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "tags",
+      "category"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 63,
+      "overlapTokens": [
+        "20",
+        "ai",
+        "ai가",
+        "ai는",
+        "ai로",
+        "개의",
+        "것이다",
+        "그가",
+        "깊이",
+        "끝에",
+        "남겨",
+        "대신"
+      ],
+      "titleOverlap": [
+        "않은",
+        "위에"
+      ],
+      "sharedTags": [
+        "AI"
+      ],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=63;titleOverlap=2;challengeSignal=false",
+    "status": "approved"
+  },
+  {
+    "from": "when-the-fog-lifts-islands-become-ranges",
+    "to": "14-5-hours",
+    "type": "REFRAMES",
+    "strength": 0.517,
+    "sourceClaimId": "when-the-fog-lifts-islands-become-ranges-c1",
+    "sourceEvidence": "그런데 이제 지치지 않고 수만 가지 낱말을 지어 보고 버리는 AI가 사람 옆자리에 앉았다.",
+    "targetEvidence": "AI는 이미 그것을 아득히 넘어섰다.",
+    "label": "「아무도 지시하지 않은 14.5시간」은 「안개가 걷히면 섬들은 산맥이 된다」의 주제를 다른 맥락에서 다시 바라본다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "tags",
+      "category"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 65,
+      "overlapTokens": [
+        "20",
+        "ai",
+        "ai가",
+        "ai는",
+        "claude",
+        "가지",
+        "가지를",
+        "것이다",
+        "그는",
+        "그런데",
+        "남을",
+        "넘어섰다"
+      ],
+      "titleOverlap": [
+        "아무도",
+        "않은"
+      ],
+      "sharedTags": [
+        "AI"
+      ],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=65;titleOverlap=2;challengeSignal=false",
+    "status": "approved"
+  },
+  {
     "from": "busan-science-high-class-cut-private-tutoring",
     "to": "how-to-test-intelligence-we-cannot-remove",
     "type": "DEEPENS",
@@ -5629,39 +5758,41 @@
   },
   {
     "from": "post-185",
-    "to": "the-right-to-turn-on-a-brain",
-    "type": "RESONATES",
+    "to": "when-the-fog-lifts-islands-become-ranges",
+    "type": "REFRAMES",
     "strength": 0.35,
     "sourceClaimId": "post-185-c1",
-    "sourceEvidence": "이제 중요한 것은 전 세계 사람들이 그 나라의 인프라 위에서 만들고 싶어 하게 만드는 것이다.",
-    "targetEvidence": "그래서 존재의 권리는 원하는 것을 얻는 데서 끝나서는 안 된다.",
-    "label": "「뇌를 켜는 사람의 권한」은 「Fable 5 차단 사태와 한국의 오픈 소버린 AI 전략」의 핵심 문제와 맞닿는다",
+    "sourceEvidence": "잠가두는 곳이 아니라, 계속 들르게 만드는 곳.",
+    "targetEvidence": "0이라는 낱말이 없던 시절에는 아무것도 없는 자리를 셀 수 없었을 것이다.",
+    "label": "「안개가 걷히면 섬들은 산맥이 된다」은 「Fable 5 차단 사태와 한국의 오픈 소버린 AI 전략」의 주제를 다른 맥락에서 다시 바라본다",
     "source": "deterministic-candidate-pipeline",
     "signals": [
       "content",
       "category"
     ],
     "signalDetails": {
-      "lexicalOverlap": 68,
+      "lexicalOverlap": 44,
       "overlapTokens": [
-        "강한",
-        "것을",
+        "ai",
+        "claude",
+        "것도",
         "것이다",
-        "경험",
-        "경험을",
+        "곳이",
+        "공개",
         "그런데",
-        "누가",
-        "답을",
-        "데서",
-        "돈을",
+        "누구나",
         "되고",
-        "만드는"
+        "만드는",
+        "많이",
+        "모든"
       ],
-      "titleOverlap": [],
+      "titleOverlap": [
+        "ai"
+      ],
       "sharedTags": [],
       "sharedConcepts": []
     },
-    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=68;titleOverlap=0;challengeSignal=false",
+    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=44;titleOverlap=1;challengeSignal=false",
     "status": "approved"
   },
   {
@@ -5755,39 +5886,41 @@
   },
   {
     "from": "post-178",
-    "to": "kpop-fandom-digital-parliament",
-    "type": "RESONATES",
+    "to": "when-the-fog-lifts-islands-become-ranges",
+    "type": "REFRAMES",
     "strength": 0.35,
     "sourceClaimId": "post-178-c1",
-    "sourceEvidence": "통제된 환경, 명확한 신원인증, 공개된 규칙, 제한된 권한이 있다면 에이전트도 일종의 게이머가 될 수 있다는 가능성이다.",
-    "targetEvidence": "팬덤이라는 가장 감정적이고 인간적인 영역에서, 99%의 신뢰와 100%에 가까운 검증 가능성이 실제로 다른 세계를 만든다는 것을 보여주기 때문이다.",
-    "label": "「K-POP 팬덤은 어떻게 디지털 의회가 되었나」은 「Pokemondev.com Harness Hackathon 후기」의 핵심 문제와 맞닿는다",
+    "sourceEvidence": "문제는 봇의 존재가 아니라, 신원도 규칙도 없는 봇이다.\" 결국 Pokemondev.com Harness Hackathon이 던진 질문은 \"AI가 포켓몬을 대신 깰 수 있는가?\"보다 깊다.",
+    "targetEvidence": "AI가 넓혀 가는 세계가 사람에게서 멀어지기만 하는 것은 아닐지도 모른다.",
+    "label": "「안개가 걷히면 섬들은 산맥이 된다」은 「Pokemondev.com Harness Hackathon 후기」의 주제를 다른 맥락에서 다시 바라본다",
     "source": "deterministic-candidate-pipeline",
     "signals": [
       "content",
       "category"
     ],
     "signalDetails": {
-      "lexicalOverlap": 53,
+      "lexicalOverlap": 43,
       "overlapTokens": [
-        "가능성",
-        "가능한",
+        "ai",
+        "ai가",
+        "com",
+        "가지를",
         "검증",
-        "것을",
-        "결과를",
-        "결국",
-        "경험",
-        "공개된",
-        "기억과",
-        "기존",
+        "것이다",
+        "그렇게",
+        "나왔다",
         "누군가",
-        "말은"
+        "대신",
+        "말은",
+        "모든"
       ],
-      "titleOverlap": [],
+      "titleOverlap": [
+        "com"
+      ],
       "sharedTags": [],
       "sharedConcepts": []
     },
-    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=53;titleOverlap=0;challengeSignal=false",
+    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=43;titleOverlap=1;challengeSignal=false",
     "status": "approved"
   },
   {

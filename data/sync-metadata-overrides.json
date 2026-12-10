@@ -482,5 +482,19 @@
       "교육",
       "Nitro"
     ]
+  },
+  "237": {
+    "slug": "when-the-fog-lifts-islands-become-ranges",
+    "title": "안개가 걷히면 섬들은 산맥이 된다",
+    "titleEn": "When the Fog Lifts, Islands Become Ranges",
+    "category": "탐험",
+    "depth": "deep",
+    "contentHash": "3081:131274195",
+    "summary": "수학자 알푀게가 AI로 얻었다는 올바른 정의 하나를 실마리로, 지식의 끝이 답이 아닌 말이 모자란 자리에 생긴다는 생각을 따라간다.",
+    "tags": [
+      "AI",
+      "수학",
+      "검증"
+    ]
   }
 }
