@@ -1,40 +1,46 @@
 {
-  "checkedAt": "2026-11-30T16:31:38.641Z",
-  "releaseCommit": "f2a120722ac7408c07c927f6d73d188de203c9cb",
-  "deploymentUrl": "https://carrotcave-f4bah1e89-seojoonkims-projects.vercel.app",
-  "counts": {
-    "new": 0,
-    "updated": 1,
-    "unchanged": 2,
-    "pending": 0
-  },
+  "releasedAt": "2026-12-10T06:09:47.230Z",
+  "releaseCommits": [
+    "a85c06f96736507d147a8311ef32f6433f6cc4bb",
+    "72ffdb0103d7c67e19481b5760001bb191604203"
+  ],
+  "deployment": "https://carrotcave-bvgo4vaa9-seojoonkims-projects.vercel.app",
+  "canonical": "https://carrotcave.com",
   "items": [
     {
-      "telegramId": 236,
+      "id": 237,
+      "title": "안개가 걷히면 섬들은 산맥이 된다",
+      "slug": "when-the-fog-lifts-islands-become-ranges",
+      "bodySha256Normalized": "f90de9f6a08dca509ddb1f95282ce60957ca966c7c515b61616f7a8078103f7e",
+      "status": "live-verified",
+      "canonical": {
+        "/": 200,
+        "/en": 200
+      }
+    },
+    {
+      "id": 236,
       "title": "부산일과학고 1-2반 학생들은 왜 학원을 줄였는가",
       "slug": "busan-science-high-class-cut-private-tutoring",
-      "sourceHash": "3d45bd841413defb92ba1f026c83d01cfd079ad56e2d10df225f61e8f39c5816",
-      "result": "updated-redeployed",
-      "url": "https://carrotcave.com/posts/busan-science-high-class-cut-private-tutoring"
+      "bodySha256Normalized": "3d45bd841413defb92ba1f026c83d01cfd079ad56e2d10df225f61e8f39c5816",
+      "status": "live-verified",
+      "canonical": {
+        "/": 200,
+        "/en": 200
+      }
     },
     {
-      "telegramId": 235,
+      "id": 235,
       "title": "식지 않는 메아리",
       "slug": "echoes-that-stay-warm",
-      "sourceHash": "037cce2d0a6dcbadeac2c6943e61b5adcab5d7449d5fe1594f24438acc73c529",
-      "result": "unchanged",
-      "url": "https://carrotcave.com/posts/echoes-that-stay-warm"
-    },
-    {
-      "telegramId": 234,
-      "title": "벗을 수 없는 지능을 어떻게 시험할 것인가",
-      "slug": "how-to-test-intelligence-we-cannot-remove",
-      "sourceHash": "eb75ece58bc5804e43cd5a1fff3822db40532ed5787c6f8458342458bcb74904",
-      "result": "unchanged",
-      "url": "https://carrotcave.com/posts/how-to-test-intelligence-we-cannot-remove"
+      "bodySha256Normalized": "037cce2d0a6dcbadeac2c6943e61b5adcab5d7449d5fe1594f24438acc73c529",
+      "status": "live-verified",
+      "canonical": {
+        "/": 200,
+        "/en": 200
+      }
     }
   ],
-  "testsPassed": 526,
-  "liveProofSha256": "45f0bf23ba32c9fbede395ae9fac95b3f8d1a4dc91dbc8abeb5922dba5b7ad30",
-  "initialReason": "#236 KO canonical error:fetch failed; required NEEDS_DEPLOY release path completed"
+  "proofSha256": "19c0ad83cae4ae3ccef7c23eb2299942b2e65b3972c681077d8b1f9eea81503b",
+  "note": "#237 new; EN translated via local Hermes route (Codex LB 503 no_accounts); tweet card original-link fix"
 }
