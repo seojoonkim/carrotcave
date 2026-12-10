@@ -178,7 +178,10 @@ export default function TweetEmbed({ url }: { url: string }) {
           color: 'rgba(236,238,245,0.35)',
           alignItems: 'center',
         }}>
-          <span>{formatDate(tweet.date)}</span>
+          {/* The loaded card must still link to the original post (the author's link is part of the body). */}
+          <a href={url} target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'none' }}>
+            {formatDate(tweet.date)}
+          </a>
           {tweet.retweets > 0 && <span>🔁 {formatNum(tweet.retweets)}</span>}
           {tweet.likes > 0 && <span>❤️ {formatNum(tweet.likes)}</span>}
         </div>

@@ -14,3 +14,8 @@ test('tweet media proof harness checks decoded playback', () => {
   assert.match(probe, /videoWidth/);
   assert.match(probe, /totalVideoFrames/);
 });
+
+test('a loaded tweet card still links to the original post URL', () => {
+  const card = source.slice(source.indexOf('data-tweet-embed'));
+  assert.match(card, /<a href=\{url\}/);
+});
