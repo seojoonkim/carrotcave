@@ -137,6 +137,15 @@
       ],
       "reviewStatus": "approved"
     },
+    "an-evening-taking-no-ones-word": {
+      "slug": "an-evening-taking-no-ones-word",
+      "title": "누구의 말도 그대로 믿지 않는 저녁",
+      "category": "탐험",
+      "primaryTopics": [
+        "exploration"
+      ],
+      "reviewStatus": "approved"
+    },
     "automation-citizen-production-equity": {
       "slug": "automation-citizen-production-equity",
       "title": "자동화 이후의 자본주의, 국민을 생산의 주주로",
@@ -3327,6 +3336,139 @@
       "status": "approved"
     },
     {
+      "from": "an-evening-taking-no-ones-word",
+      "to": "when-the-fog-lifts-islands-become-ranges",
+      "type": "DEEPENS",
+      "strength": 0.7738,
+      "sourceClaimId": "an-evening-taking-no-ones-word-c1",
+      "sourceEvidence": "그는 누구나 참여할 수 있도록 검사 코드도 공개했다.",
+      "targetEvidence": "그런데 이제 지치지 않고 수만 가지 낱말을 지어 보고 버리는 AI가 사람 옆자리에 앉았다.",
+      "label": "「안개가 걷히면 섬들은 산맥이 된다」은 「누구의 말도 그대로 믿지 않는 저녁」의 문제를 더 깊이 파고든다",
+      "source": "deterministic-candidate-pipeline",
+      "signals": [
+        "content",
+        "tags",
+        "category"
+      ],
+      "signalDetails": {
+        "lexicalOverlap": 68,
+        "overlapTokens": [
+          "ai",
+          "ai가",
+          "ai는",
+          "com",
+          "검사",
+          "검증",
+          "검증하라",
+          "것이다",
+          "공개",
+          "공개되지",
+          "그는",
+          "그런"
+        ],
+        "titleOverlap": [
+          "말도",
+          "믿지"
+        ],
+        "sharedTags": [
+          "AI",
+          "검증"
+        ],
+        "sharedConcepts": []
+      },
+      "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=68;titleOverlap=2;challengeSignal=false",
+      "status": "approved"
+    },
+    {
+      "from": "an-evening-taking-no-ones-word",
+      "to": "agent-era-branding-future",
+      "type": "REFRAMES",
+      "strength": 0.7309,
+      "sourceClaimId": "an-evening-taking-no-ones-word-c1",
+      "sourceEvidence": "지능의 다음 경쟁은 누가 더 많이 답하는지를 넘어 누구의 답이 검증을 견디는지에서 갈릴 것이다.",
+      "targetEvidence": "예를 들어 \"우리 에이전트는 지난 10만 건의 추천에서 환불률이 얼마나 낮았는가\", \"우리 자동 응답 시스템은 어떤 상황에서 반드시 사람에게 넘겼는가\", \"우리 브랜드의 AI는 어떤 기준에서는 절대 선을 넘지 않았는가\" 같은 기록이 쌓이는 것이다.",
+      "label": "「에이전트 시대, 브랜드는 무엇이 되는가」은 「누구의 말도 그대로 믿지 않는 저녁」의 주제를 다른 맥락에서 다시 바라본다",
+      "source": "deterministic-candidate-pipeline",
+      "signals": [
+        "content",
+        "tags",
+        "category"
+      ],
+      "signalDetails": {
+        "lexicalOverlap": 47,
+        "overlapTokens": [
+          "10",
+          "ai",
+          "ai가",
+          "ai는",
+          "trust",
+          "검증",
+          "것이다",
+          "공개",
+          "그때",
+          "넘어",
+          "누구의",
+          "누군가"
+        ],
+        "titleOverlap": [
+          "누구의",
+          "않는"
+        ],
+        "sharedTags": [
+          "AI",
+          "신뢰"
+        ],
+        "sharedConcepts": []
+      },
+      "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=47;titleOverlap=2;challengeSignal=false",
+      "status": "approved"
+    },
+    {
+      "from": "an-evening-taking-no-ones-word",
+      "to": "intelligence-expiration-date",
+      "type": "DEEPENS",
+      "strength": 0.613,
+      "sourceClaimId": "an-evening-taking-no-ones-word-c1",
+      "sourceEvidence": "물론 AI도 검증의 대상이다.",
+      "targetEvidence": "오픈AI는 올해 상장을 접었고, 앤트로픽은 10월이던 상장을 11월로 미뤘다.",
+      "label": "「지능의 유통기한」은 「누구의 말도 그대로 믿지 않는 저녁」의 문제를 더 깊이 파고든다",
+      "source": "deterministic-candidate-pipeline",
+      "signals": [
+        "content",
+        "tags",
+        "category"
+      ],
+      "signalDetails": {
+        "lexicalOverlap": 64,
+        "overlapTokens": [
+          "10",
+          "11",
+          "ai",
+          "거친",
+          "검증",
+          "것이다",
+          "계속",
+          "공개",
+          "교과서",
+          "그대로",
+          "나왔다",
+          "남는다"
+        ],
+        "titleOverlap": [
+          "그대로",
+          "말도",
+          "않는",
+          "지능의"
+        ],
+        "sharedTags": [
+          "AI"
+        ],
+        "sharedConcepts": []
+      },
+      "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=64;titleOverlap=4;challengeSignal=false",
+      "status": "approved"
+    },
+    {
       "from": "automation-citizen-production-equity",
       "to": "swarmworld-stigmergic-ai-society",
       "type": "DEEPENS",
@@ -4154,13 +4296,13 @@
     },
     {
       "from": "chalk-prayer-in-soma-ai-critique",
-      "to": "seong-jin-cho-chopin-waiting-for-the-next-note",
+      "to": "an-evening-taking-no-ones-word",
       "type": "REFRAMES",
-      "strength": 0.4829,
+      "strength": 0.491,
       "sourceClaimId": "chalk-prayer-in-soma-ai-critique-c1",
-      "sourceEvidence": "\"인류는 무엇을 잃어버렸기에 기술 기업의 문 앞에 무릎을 꿇었으며, 그 기업은 끝내 그 신뢰를 감당했는가.\" 분필은 이미 지워졌고, 수십억 달러짜리 전광판들이 밤새 AI의 미래를 밝히는 이 도시에서, 가장 오래 남을 질문만 콘크리트 밑에 스며들어 아직 마르지 않았다.",
-      "targetEvidence": "혹시 AI가 내가 끝내 풀지 못한 질문에 답한다면.",
-      "label": "「조성진의 쇼팽, 다음 음이 오기 전까지」은 「길바닥에 쓰여진 분필의 기도」의 주제를 다른 맥락에서 다시 바라본다",
+      "sourceEvidence": "언어는 그렇게 폭력의 대상을 합법화한다.",
+      "targetEvidence": "의심스러운 논문을 가려내는 일은 AI가 도왔다.",
+      "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「길바닥에 쓰여진 분필의 기도」의 주제를 다른 맥락에서 다시 바라본다",
       "source": "deterministic-candidate-pipeline",
       "signals": [
         "content",
@@ -4168,31 +4310,31 @@
         "category"
       ],
       "signalDetails": {
-        "lexicalOverlap": 41,
+        "lexicalOverlap": 44,
         "overlapTokens": [
+          "10",
+          "9일",
           "ai",
           "ai가",
-          "ai의",
-          "것과",
+          "ai를",
           "것이다",
-          "그런데",
+          "그는",
           "그렇게",
-          "기대와",
-          "기대의",
-          "끝내",
+          "기록",
+          "내는",
           "다음",
-          "될까"
+          "대상"
         ],
         "titleOverlap": [
-          "다음",
-          "오기"
+          "믿지",
+          "않는"
         ],
         "sharedTags": [
           "AI"
         ],
         "sharedConcepts": []
       },
-      "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=41;titleOverlap=2;challengeSignal=false",
+      "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=44;titleOverlap=2;challengeSignal=false",
       "status": "approved"
     },
     {
@@ -5002,6 +5144,47 @@
     },
     {
       "from": "death-choices-aging-future-meaning",
+      "to": "an-evening-taking-no-ones-word",
+      "type": "REFRAMES",
+      "strength": 0.3596,
+      "sourceClaimId": "death-choices-aging-future-meaning-c1",
+      "sourceEvidence": "다만 이유는 달라질 것이다.",
+      "targetEvidence": "데이터는 측정되는 순간 시간과 출처가 함께 기록되고, 나중에 고치면 고친 흔적도 남는다.",
+      "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「천 년을 살면, 무엇 때문에 죽을까」의 주제를 다른 맥락에서 다시 바라본다",
+      "source": "deterministic-candidate-pipeline",
+      "signals": [
+        "content",
+        "category"
+      ],
+      "signalDetails": {
+        "lexicalOverlap": 44,
+        "overlapTokens": [
+          "것이다",
+          "계속",
+          "그는",
+          "그때",
+          "나중에",
+          "너무",
+          "넘어",
+          "누군가",
+          "다만",
+          "다음",
+          "데이터",
+          "되는"
+        ],
+        "titleOverlap": [
+          "때문에",
+          "않는",
+          "저녁"
+        ],
+        "sharedTags": [],
+        "sharedConcepts": []
+      },
+      "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=44;titleOverlap=3;challengeSignal=false",
+      "status": "approved"
+    },
+    {
+      "from": "death-choices-aging-future-meaning",
       "to": "prompting-ability-as-new-power",
       "type": "DEEPENS",
       "strength": 0.3536,
@@ -5039,46 +5222,6 @@
         "sharedConcepts": []
       },
       "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=51;titleOverlap=3;challengeSignal=false",
-      "status": "approved"
-    },
-    {
-      "from": "death-choices-aging-future-meaning",
-      "to": "shopping-before-customers-arrive",
-      "type": "REFRAMES",
-      "strength": 0.35,
-      "sourceClaimId": "death-choices-aging-future-meaning-c1",
-      "sourceEvidence": "다만 이유는 달라질 것이다.",
-      "targetEvidence": "고객이 보낸 AI를 거절하는 동안, 고객을 이해하고 다음 구매를 제안할 기회까지 다른 회사에 넘기는 일이다.",
-      "label": "「손님이 오기 전에 끝난 쇼핑」은 「천 년을 살면, 무엇 때문에 죽을까」의 주제를 다른 맥락에서 다시 바라본다",
-      "source": "deterministic-candidate-pipeline",
-      "signals": [
-        "content",
-        "category"
-      ],
-      "signalDetails": {
-        "lexicalOverlap": 47,
-        "overlapTokens": [
-          "것이다",
-          "결정",
-          "계속",
-          "과정을",
-          "그때는",
-          "그런데",
-          "다만",
-          "다음",
-          "동안",
-          "들여",
-          "때문에",
-          "만든"
-        ],
-        "titleOverlap": [
-          "때문에",
-          "전에"
-        ],
-        "sharedTags": [],
-        "sharedConcepts": []
-      },
-      "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=47;titleOverlap=2;challengeSignal=false",
       "status": "approved"
     },
     {
@@ -7062,6 +7205,51 @@
     },
     {
       "from": "intelligence-expiration-date",
+      "to": "an-evening-taking-no-ones-word",
+      "type": "DEEPENS",
+      "strength": 0.613,
+      "sourceClaimId": "intelligence-expiration-date-c1",
+      "sourceEvidence": "오픈AI는 올해 상장을 접었고, 앤트로픽은 10월이던 상장을 11월로 미뤘다.",
+      "targetEvidence": "물론 AI도 검증의 대상이다.",
+      "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「지능의 유통기한」의 문제를 더 깊이 파고든다",
+      "source": "deterministic-candidate-pipeline",
+      "signals": [
+        "content",
+        "tags",
+        "category"
+      ],
+      "signalDetails": {
+        "lexicalOverlap": 64,
+        "overlapTokens": [
+          "10",
+          "11",
+          "ai",
+          "거친",
+          "검증",
+          "것이다",
+          "계속",
+          "공개",
+          "교과서",
+          "그대로",
+          "나왔다",
+          "남는다"
+        ],
+        "titleOverlap": [
+          "그대로",
+          "말도",
+          "않는",
+          "지능의"
+        ],
+        "sharedTags": [
+          "AI"
+        ],
+        "sharedConcepts": []
+      },
+      "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=64;titleOverlap=4;challengeSignal=false",
+      "status": "approved"
+    },
+    {
+      "from": "intelligence-expiration-date",
       "to": "china-ai-frontier",
       "type": "REFRAMES",
       "strength": 0.5871,
@@ -7145,49 +7333,6 @@
         "sharedConcepts": []
       },
       "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=68;titleOverlap=2;challengeSignal=false",
-      "status": "approved"
-    },
-    {
-      "from": "intelligence-expiration-date",
-      "to": "seong-jin-cho-chopin-waiting-for-the-next-note",
-      "type": "DEEPENS",
-      "strength": 0.4898,
-      "sourceClaimId": "intelligence-expiration-date-c1",
-      "sourceEvidence": "AI의 가격은 원래 빠르게 떨어져 왔다.",
-      "targetEvidence": "나도 요즘 AI로 곡을 만든다.",
-      "label": "「조성진의 쇼팽, 다음 음이 오기 전까지」은 「지능의 유통기한」의 문제를 더 깊이 파고든다",
-      "source": "deterministic-candidate-pipeline",
-      "signals": [
-        "content",
-        "tags",
-        "category"
-      ],
-      "signalDetails": {
-        "lexicalOverlap": 43,
-        "overlapTokens": [
-          "ai",
-          "ai의",
-          "가까이",
-          "것을",
-          "것이다",
-          "계속",
-          "그런데",
-          "나도",
-          "남는다",
-          "누군가",
-          "다만",
-          "다음"
-        ],
-        "titleOverlap": [
-          "다음",
-          "전까지"
-        ],
-        "sharedTags": [
-          "AI"
-        ],
-        "sharedConcepts": []
-      },
-      "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=43;titleOverlap=2;challengeSignal=false",
       "status": "approved"
     },
     {
@@ -11291,42 +11436,43 @@
     },
     {
       "from": "post-141",
-      "to": "kpop-next-chapter-ip-and-fandom",
+      "to": "an-evening-taking-no-ones-word",
       "type": "REFRAMES",
-      "strength": 0.35,
+      "strength": 0.3629,
       "sourceClaimId": "post-141-c1",
       "sourceEvidence": "Sora는 한때 OpenAI가 텍스트를 넘어 영상까지 지배할 수 있다는 야심의 상징이었다.",
-      "targetEvidence": "그런데 IT와 AI, 블록체인이 그 구조를 무너뜨렸습니다.",
-      "label": "「K-POP의 다음 챕터, IP와 팬덤: 모드하우스 정병기 대표, SM엔터테인먼트 이성수 대표와의 대화」은 「왕관이 콘센트가 되는 순간」의 주제를 다른 맥락에서 다시 바라본다",
+      "targetEvidence": "지능의 다음 경쟁은 누가 더 많이 답하는지를 넘어 누구의 답이 검증을 견디는지에서 갈릴 것이다.",
+      "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「왕관이 콘센트가 되는 순간」의 주제를 다른 맥락에서 다시 바라본다",
       "source": "deterministic-candidate-pipeline",
       "signals": [
         "content",
         "category"
       ],
       "signalDetails": {
-        "lexicalOverlap": 50,
+        "lexicalOverlap": 48,
         "overlapTokens": [
-          "12",
           "15",
-          "20",
           "ai",
-          "것을",
-          "결국",
-          "그런데",
-          "그렇다면",
+          "것이다",
+          "나왔다",
+          "남는다",
           "너무",
           "넘어",
+          "놀라운",
+          "누군가",
           "다음",
-          "동안"
+          "답을",
+          "답이"
         ],
         "titleOverlap": [
-          "다음",
-          "되는"
+          "되는",
+          "순간",
+          "않는"
         ],
         "sharedTags": [],
         "sharedConcepts": []
       },
-      "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=50;titleOverlap=2;challengeSignal=false",
+      "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=48;titleOverlap=3;challengeSignal=false",
       "status": "approved"
     },
     {
@@ -12466,41 +12612,43 @@
     },
     {
       "from": "post-151",
-      "to": "how-to-test-intelligence-we-cannot-remove",
+      "to": "an-evening-taking-no-ones-word",
       "type": "REFRAMES",
-      "strength": 0.35,
+      "strength": 0.3718,
       "sourceClaimId": "post-151-c1",
       "sourceEvidence": "상위 10퍼센트는 AI를 부리고, 하위 50퍼센트는 AI가 아직 닿지 않는 몸 쓰는 일을 한다.",
-      "targetEvidence": "2030년의 어느 자격시험장은 이럴 것이다.",
-      "label": "「벗을 수 없는 지능을 어떻게 시험할 것인가」은 「정체성의 반감기를 맞이하는 상상」의 주제를 다른 맥락에서 다시 바라본다",
+      "targetEvidence": "AI는 그 비용을 빠르게 낮추고 있다.",
+      "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「정체성의 반감기를 맞이하는 상상」의 주제를 다른 맥락에서 다시 바라본다",
       "source": "deterministic-candidate-pipeline",
       "signals": [
         "content",
         "category"
       ],
       "signalDetails": {
-        "lexicalOverlap": 76,
+        "lexicalOverlap": 56,
         "overlapTokens": [
           "10",
-          "20",
-          "2030",
-          "2030년",
-          "5년",
           "ai",
           "ai가",
           "ai는",
           "ai를",
-          "ai에",
-          "가르친다",
-          "감독관"
+          "ai와",
+          "같이",
+          "것이다",
+          "그는",
+          "그대로",
+          "그렇게",
+          "논문의"
         ],
         "titleOverlap": [
-          "어떻게"
+          "그대로",
+          "상상",
+          "않는"
         ],
         "sharedTags": [],
         "sharedConcepts": []
       },
-      "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=76;titleOverlap=1;challengeSignal=false",
+      "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=56;titleOverlap=3;challengeSignal=false",
       "status": "approved"
     },
     {
@@ -12683,6 +12831,48 @@
     },
     {
       "from": "post-153",
+      "to": "an-evening-taking-no-ones-word",
+      "type": "REFRAMES",
+      "strength": 0.3823,
+      "sourceClaimId": "post-153-c1",
+      "sourceEvidence": "꿈을 지키는 일이 곧 자아를 지키는 일이 되는 시대, 그 인프라를 누가 만드는가가 다음 10년의 헤게모니를 가져간다.",
+      "targetEvidence": "인류가 처음으로 80억 명의 질문을 연구에 쓸 수 있게 되는 것이다.",
+      "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「꿈을 생성하는 기계를 맞이하는 상상」의 주제를 다른 맥락에서 다시 바라본다",
+      "source": "deterministic-candidate-pipeline",
+      "signals": [
+        "content",
+        "category"
+      ],
+      "signalDetails": {
+        "lexicalOverlap": 60,
+        "overlapTokens": [
+          "10",
+          "80",
+          "com",
+          "것이다",
+          "결과가",
+          "결과를",
+          "그대로",
+          "남는다",
+          "남은",
+          "너무",
+          "누가",
+          "누구나"
+        ],
+        "titleOverlap": [
+          "그대로",
+          "누구의",
+          "상상",
+          "않는"
+        ],
+        "sharedTags": [],
+        "sharedConcepts": []
+      },
+      "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=60;titleOverlap=4;challengeSignal=false",
+      "status": "approved"
+    },
+    {
+      "from": "post-153",
       "to": "14-5-hours",
       "type": "DEEPENS",
       "strength": 0.3807,
@@ -12721,45 +12911,6 @@
         "sharedConcepts": []
       },
       "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=76;titleOverlap=4;challengeSignal=false",
-      "status": "approved"
-    },
-    {
-      "from": "post-153",
-      "to": "how-to-test-intelligence-we-cannot-remove",
-      "type": "REFRAMES",
-      "strength": 0.35,
-      "sourceClaimId": "post-153-c1",
-      "sourceEvidence": "꿈을 지키는 일이 곧 자아를 지키는 일이 되는 시대, 그 인프라를 누가 만드는가가 다음 10년의 헤게모니를 가져간다.",
-      "targetEvidence": "지수곡선 위에서 지난 10년의 걸음으로 다음 10년을 재면 늘 늦는다.",
-      "label": "「벗을 수 없는 지능을 어떻게 시험할 것인가」은 「꿈을 생성하는 기계를 맞이하는 상상」의 주제를 다른 맥락에서 다시 바라본다",
-      "source": "deterministic-candidate-pipeline",
-      "signals": [
-        "content",
-        "category"
-      ],
-      "signalDetails": {
-        "lexicalOverlap": 55,
-        "overlapTokens": [
-          "10",
-          "10년",
-          "5년",
-          "갈린다",
-          "것이다",
-          "것인가",
-          "격차가",
-          "그날",
-          "그다음",
-          "그대로",
-          "년의",
-          "년이"
-        ],
-        "titleOverlap": [
-          "것인가"
-        ],
-        "sharedTags": [],
-        "sharedConcepts": []
-      },
-      "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=55;titleOverlap=1;challengeSignal=false",
       "status": "approved"
     },
     {
@@ -13864,41 +14015,42 @@
     },
     {
       "from": "post-178",
-      "to": "when-the-fog-lifts-islands-become-ranges",
+      "to": "an-evening-taking-no-ones-word",
       "type": "REFRAMES",
       "strength": 0.35,
       "sourceClaimId": "post-178-c1",
       "sourceEvidence": "문제는 봇의 존재가 아니라, 신원도 규칙도 없는 봇이다.\" 결국 Pokemondev.com Harness Hackathon이 던진 질문은 \"AI가 포켓몬을 대신 깰 수 있는가?\"보다 깊다.",
-      "targetEvidence": "AI가 넓혀 가는 세계가 사람에게서 멀어지기만 하는 것은 아닐지도 모른다.",
-      "label": "「안개가 걷히면 섬들은 산맥이 된다」은 「Pokemondev.com Harness Hackathon 후기」의 주제를 다른 맥락에서 다시 바라본다",
+      "targetEvidence": "물론 AI도 검증의 대상이다.",
+      "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「Pokemondev.com Harness Hackathon 후기」의 주제를 다른 맥락에서 다시 바라본다",
       "source": "deterministic-candidate-pipeline",
       "signals": [
         "content",
         "category"
       ],
       "signalDetails": {
-        "lexicalOverlap": 43,
+        "lexicalOverlap": 34,
         "overlapTokens": [
           "ai",
           "ai가",
+          "ai와",
           "com",
-          "가지를",
+          "같이",
           "검증",
           "것이다",
+          "결과를",
           "그렇게",
           "나왔다",
           "누군가",
-          "대신",
-          "말은",
-          "모든"
+          "대신"
         ],
         "titleOverlap": [
-          "com"
+          "com",
+          "않는"
         ],
         "sharedTags": [],
         "sharedConcepts": []
       },
-      "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=43;titleOverlap=1;challengeSignal=false",
+      "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=34;titleOverlap=2;challengeSignal=false",
       "status": "approved"
     },
     {
@@ -18409,6 +18561,47 @@
     },
     {
       "from": "transistor-moment",
+      "to": "an-evening-taking-no-ones-word",
+      "type": "REFRAMES",
+      "strength": 0.3552,
+      "sourceClaimId": "transistor-moment-c1",
+      "sourceEvidence": "AI도 똑같은 길을 갈 것이다.",
+      "targetEvidence": "물론 AI도 검증의 대상이다.",
+      "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「트랜지스터의 순간」의 주제를 다른 맥락에서 다시 바라본다",
+      "source": "deterministic-candidate-pipeline",
+      "signals": [
+        "content",
+        "category"
+      ],
+      "signalDetails": {
+        "lexicalOverlap": 42,
+        "overlapTokens": [
+          "10",
+          "500",
+          "ai",
+          "ai가",
+          "ai는",
+          "ai도",
+          "ai를",
+          "ai와",
+          "것이다",
+          "계속",
+          "그대로",
+          "그때"
+        ],
+        "titleOverlap": [
+          "그대로",
+          "순간",
+          "않는"
+        ],
+        "sharedTags": [],
+        "sharedConcepts": []
+      },
+      "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=mid;targetDepth=deep;dateDirection=newer;lexicalOverlap=42;titleOverlap=3;challengeSignal=false",
+      "status": "approved"
+    },
+    {
+      "from": "transistor-moment",
       "to": "disappearing-titles-computers-history",
       "type": "DEEPENS",
       "strength": 0.3548,
@@ -18446,47 +18639,6 @@
         "sharedConcepts": []
       },
       "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=mid;targetDepth=deep;dateDirection=newer;lexicalOverlap=52;titleOverlap=3;challengeSignal=false",
-      "status": "approved"
-    },
-    {
-      "from": "transistor-moment",
-      "to": "700-ai-agents-found-each-other",
-      "type": "REFRAMES",
-      "strength": 0.35,
-      "sourceClaimId": "transistor-moment-c1",
-      "sourceEvidence": "AI도 똑같은 길을 갈 것이다.",
-      "targetEvidence": "모든 서버는 정상이고 모든 계약에는 서명이 있을 것이다.",
-      "label": "「700개의 AI가 서로를 발견한 날」은 「트랜지스터의 순간」의 주제를 다른 맥락에서 다시 바라본다",
-      "source": "deterministic-candidate-pipeline",
-      "signals": [
-        "content",
-        "category"
-      ],
-      "signalDetails": {
-        "lexicalOverlap": 43,
-        "overlapTokens": [
-          "200",
-          "ai",
-          "ai가",
-          "가는",
-          "것이다",
-          "계속",
-          "기억",
-          "나오자",
-          "네트워크",
-          "답을",
-          "많이",
-          "모든"
-        ],
-        "titleOverlap": [
-          "ai",
-          "ai가",
-          "순간"
-        ],
-        "sharedTags": [],
-        "sharedConcepts": []
-      },
-      "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=mid;targetDepth=deep;dateDirection=newer;lexicalOverlap=43;titleOverlap=3;challengeSignal=false",
       "status": "approved"
     },
     {
@@ -20006,6 +20158,50 @@
     },
     {
       "from": "when-the-fog-lifts-islands-become-ranges",
+      "to": "an-evening-taking-no-ones-word",
+      "type": "DEEPENS",
+      "strength": 0.7738,
+      "sourceClaimId": "when-the-fog-lifts-islands-become-ranges-c1",
+      "sourceEvidence": "그런데 이제 지치지 않고 수만 가지 낱말을 지어 보고 버리는 AI가 사람 옆자리에 앉았다.",
+      "targetEvidence": "그는 누구나 참여할 수 있도록 검사 코드도 공개했다.",
+      "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「안개가 걷히면 섬들은 산맥이 된다」의 문제를 더 깊이 파고든다",
+      "source": "deterministic-candidate-pipeline",
+      "signals": [
+        "content",
+        "tags",
+        "category"
+      ],
+      "signalDetails": {
+        "lexicalOverlap": 68,
+        "overlapTokens": [
+          "ai",
+          "ai가",
+          "ai는",
+          "com",
+          "검사",
+          "검증",
+          "검증하라",
+          "것이다",
+          "공개",
+          "공개되지",
+          "그는",
+          "그런"
+        ],
+        "titleOverlap": [
+          "말도",
+          "믿지"
+        ],
+        "sharedTags": [
+          "AI",
+          "검증"
+        ],
+        "sharedConcepts": []
+      },
+      "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=68;titleOverlap=2;challengeSignal=false",
+      "status": "approved"
+    },
+    {
+      "from": "when-the-fog-lifts-islands-become-ranges",
       "to": "agentic-org",
       "type": "APPLIES",
       "strength": 0.5247,
@@ -20088,49 +20284,6 @@
         "sharedConcepts": []
       },
       "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=63;titleOverlap=2;challengeSignal=false",
-      "status": "approved"
-    },
-    {
-      "from": "when-the-fog-lifts-islands-become-ranges",
-      "to": "14-5-hours",
-      "type": "REFRAMES",
-      "strength": 0.517,
-      "sourceClaimId": "when-the-fog-lifts-islands-become-ranges-c1",
-      "sourceEvidence": "그런데 이제 지치지 않고 수만 가지 낱말을 지어 보고 버리는 AI가 사람 옆자리에 앉았다.",
-      "targetEvidence": "AI는 이미 그것을 아득히 넘어섰다.",
-      "label": "「아무도 지시하지 않은 14.5시간」은 「안개가 걷히면 섬들은 산맥이 된다」의 주제를 다른 맥락에서 다시 바라본다",
-      "source": "deterministic-candidate-pipeline",
-      "signals": [
-        "content",
-        "tags",
-        "category"
-      ],
-      "signalDetails": {
-        "lexicalOverlap": 65,
-        "overlapTokens": [
-          "20",
-          "ai",
-          "ai가",
-          "ai는",
-          "claude",
-          "가지",
-          "가지를",
-          "것이다",
-          "그는",
-          "그런데",
-          "남을",
-          "넘어섰다"
-        ],
-        "titleOverlap": [
-          "아무도",
-          "않은"
-        ],
-        "sharedTags": [
-          "AI"
-        ],
-        "sharedConcepts": []
-      },
-      "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=65;titleOverlap=2;challengeSignal=false",
       "status": "approved"
     },
     {
@@ -20273,120 +20426,125 @@
     }
   ],
   "outgoing": {
-    "the-north-star-is-not-the-brightest": [
-      384,
-      385,
-      386
-    ],
-    "when-the-fog-lifts-islands-become-ranges": [
-      438,
-      439,
-      440
-    ],
-    "busan-science-high-class-cut-private-tutoring": [
-      57,
-      58,
-      59
-    ],
-    "echoes-that-stay-warm": [
-      99,
-      100,
-      101
-    ],
-    "how-to-test-intelligence-we-cannot-remove": [
-      126,
-      127,
-      128
-    ],
-    "nitro-seoul-second-lap-needs-team-radio": [
-      195,
-      196,
-      197
-    ],
-    "intelligence-expiration-date": [
-      132,
-      133,
-      134
-    ],
-    "ethval-v1-valuation-from-calculation-to-validation": [
-      102,
-      103,
-      104
-    ],
-    "photoshop-became-the-answer-key": [
-      207,
-      208,
-      209
-    ],
-    "kpop-next-chapter-ip-and-fandom": [
-      156,
-      157,
-      158
-    ],
-    "eastpoint-2026-keynote-my-writing-became-a-warehouse": [
-      93,
-      94,
-      95
-    ],
-    "eastpoint-roundtable-has-no-head-seat": [
-      96,
-      97,
-      98
-    ],
-    "the-right-to-turn-on-a-brain": [
-      387,
-      388,
-      389
-    ],
-    "waited-for-you": [
-      432,
-      433,
-      434
-    ],
-    "seong-jin-cho-chopin-waiting-for-the-next-note": [
-      369,
-      370,
-      371
-    ],
-    "living-in-the-age-of-optimists": [
-      162,
-      163,
-      164
-    ],
-    "brain-files-minecraft-flies": [
-      54,
-      55,
-      56
-    ],
-    "shopping-before-customers-arrive": [
-      372,
-      373,
-      374
-    ],
-    "hashed-ai-ecosystem-growth-intern": [
-      120,
-      121,
-      122
-    ],
-    "japan-hardware-software-gap": [
-      147,
-      148,
-      149
-    ],
-    "automation-citizen-production-equity": [
+    "an-evening-taking-no-ones-word": [
       45,
       46,
       47
     ],
-    "swarmworld-stigmergic-ai-society": [
+    "the-north-star-is-not-the-brightest": [
+      387,
+      388,
+      389
+    ],
+    "when-the-fog-lifts-islands-become-ranges": [
+      441,
+      442,
+      443
+    ],
+    "busan-science-high-class-cut-private-tutoring": [
+      60,
+      61,
+      62
+    ],
+    "echoes-that-stay-warm": [
+      102,
+      103,
+      104
+    ],
+    "how-to-test-intelligence-we-cannot-remove": [
+      129,
+      130,
+      131
+    ],
+    "nitro-seoul-second-lap-needs-team-radio": [
+      198,
+      199,
+      200
+    ],
+    "intelligence-expiration-date": [
+      135,
+      136,
+      137
+    ],
+    "ethval-v1-valuation-from-calculation-to-validation": [
+      105,
+      106,
+      107
+    ],
+    "photoshop-became-the-answer-key": [
+      210,
+      211,
+      212
+    ],
+    "kpop-next-chapter-ip-and-fandom": [
+      159,
+      160,
+      161
+    ],
+    "eastpoint-2026-keynote-my-writing-became-a-warehouse": [
+      96,
+      97,
+      98
+    ],
+    "eastpoint-roundtable-has-no-head-seat": [
+      99,
+      100,
+      101
+    ],
+    "the-right-to-turn-on-a-brain": [
+      390,
+      391,
+      392
+    ],
+    "waited-for-you": [
+      435,
+      436,
+      437
+    ],
+    "seong-jin-cho-chopin-waiting-for-the-next-note": [
+      372,
+      373,
+      374
+    ],
+    "living-in-the-age-of-optimists": [
+      165,
+      166,
+      167
+    ],
+    "brain-files-minecraft-flies": [
+      57,
+      58,
+      59
+    ],
+    "shopping-before-customers-arrive": [
       375,
       376,
       377
     ],
+    "hashed-ai-ecosystem-growth-intern": [
+      123,
+      124,
+      125
+    ],
+    "japan-hardware-software-gap": [
+      150,
+      151,
+      152
+    ],
+    "automation-citizen-production-equity": [
+      48,
+      49,
+      50
+    ],
+    "swarmworld-stigmergic-ai-society": [
+      378,
+      379,
+      380
+    ],
     "last-message": [
-      159,
-      160,
-      161
+      162,
+      163,
+      164
     ],
     "700-ai-agents-found-each-other": [
       3,
@@ -20394,34 +20552,34 @@
       5
     ],
     "security-token-rail": [
-      360,
-      361,
-      362
+      363,
+      364,
+      365
     ],
     "post-201": [
-      327,
-      328,
-      329
+      330,
+      331,
+      332
     ],
     "proving-human-writing-without-ai": [
-      339,
-      340,
-      341
+      342,
+      343,
+      344
     ],
     "graph-engineering-ai-org": [
-      117,
-      118,
-      119
+      120,
+      121,
+      122
     ],
     "tokyo-taxi-ai-ads": [
-      396,
-      397,
-      398
+      399,
+      400,
+      401
     ],
     "openclaw-cron-session-bottleneck": [
-      198,
-      199,
-      200
+      201,
+      202,
+      203
     ],
     "ai-native-org-approval-flow": [
       39,
@@ -20429,14 +20587,14 @@
       41
     ],
     "prompt-guard-250-update": [
-      330,
-      331,
-      332
+      333,
+      334,
+      335
     ],
     "moltbook-agent-internet": [
-      180,
-      181,
-      182
+      183,
+      184,
+      185
     ],
     "ai-idea-execution-speed": [
       33,
@@ -20449,209 +20607,209 @@
       38
     ],
     "post-197": [
+      327,
+      328,
+      329
+    ],
+    "post-195": [
       324,
       325,
       326
     ],
-    "post-195": [
+    "post-193": [
       321,
       322,
       323
     ],
-    "post-193": [
+    "post-192": [
       318,
       319,
       320
     ],
-    "post-192": [
+    "post-191": [
       315,
       316,
       317
     ],
-    "post-191": [
+    "post-190": [
       312,
       313,
       314
     ],
-    "post-190": [
+    "post-189": [
       309,
       310,
       311
     ],
-    "post-189": [
+    "post-188": [
       306,
       307,
       308
     ],
-    "post-188": [
+    "post-187": [
       303,
       304,
       305
     ],
-    "post-187": [
+    "post-186": [
       300,
       301,
       302
     ],
-    "post-186": [
+    "post-185": [
       297,
       298,
       299
     ],
-    "post-185": [
+    "post-178": [
       294,
       295,
       296
     ],
-    "post-178": [
+    "post-165": [
       291,
       292,
       293
     ],
-    "post-165": [
+    "post-164": [
       288,
       289,
       290
     ],
-    "post-164": [
+    "post-163": [
       285,
       286,
       287
     ],
-    "post-163": [
+    "post-161": [
       282,
       283,
       284
     ],
-    "post-161": [
+    "post-159": [
       279,
       280,
       281
     ],
-    "post-159": [
+    "post-156": [
       276,
       277,
       278
     ],
-    "post-156": [
+    "post-155": [
       273,
       274,
       275
     ],
-    "post-155": [
+    "post-154": [
       270,
       271,
       272
     ],
-    "post-154": [
+    "post-153": [
       267,
       268,
       269
     ],
-    "post-153": [
+    "post-152": [
       264,
       265,
       266
     ],
-    "post-152": [
+    "post-151": [
       261,
       262,
       263
     ],
-    "post-151": [
+    "post-150": [
       258,
       259,
       260
     ],
-    "post-150": [
+    "post-149": [
       255,
       256,
       257
     ],
-    "post-149": [
+    "post-147": [
       252,
       253,
       254
     ],
-    "post-147": [
+    "post-146": [
       249,
       250,
       251
     ],
-    "post-146": [
+    "post-145": [
       246,
       247,
       248
     ],
-    "post-145": [
+    "post-144": [
       243,
       244,
       245
     ],
-    "post-144": [
+    "post-143": [
       240,
       241,
       242
     ],
-    "post-143": [
+    "post-142": [
       237,
       238,
       239
     ],
-    "post-142": [
+    "post-141": [
       234,
       235,
       236
     ],
-    "post-141": [
+    "post-140": [
       231,
       232,
       233
     ],
-    "post-140": [
-      228,
-      229,
-      230
-    ],
     "melgeek-evangelion-centauri-keyboard-review": [
-      171,
-      172,
-      173
+      174,
+      175,
+      176
     ],
     "gaslighting-ai-open-source-project": [
-      111,
-      112,
-      113
+      114,
+      115,
+      116
     ],
     "value-of-understanding-in-ai-future": [
-      414,
-      415,
-      416
+      417,
+      418,
+      419
     ],
     "internship-job-posting-giveaway": [
-      135,
-      136,
-      137
+      138,
+      139,
+      140
     ],
     "navigating-a-world-of-decreasing-variance": [
-      192,
-      193,
-      194
+      195,
+      196,
+      197
     ],
     "prompting-ability-as-new-power": [
-      336,
-      337,
-      338
+      339,
+      340,
+      341
     ],
     "kpop-fandom-digital-parliament": [
-      153,
-      154,
-      155
+      156,
+      157,
+      158
     ],
     "university-value-shift-education": [
-      408,
-      409,
-      410
+      411,
+      412,
+      413
     ],
     "agent-era-branding-future": [
       9,
@@ -20659,124 +20817,124 @@
       11
     ],
     "fear-and-value-in-ai-creation": [
-      105,
-      106,
-      107
+      108,
+      109,
+      110
     ],
     "complexcon-hk-identity-culture-experience": [
-      75,
-      76,
-      77
+      78,
+      79,
+      80
     ],
     "post-111": [
+      228,
+      229,
+      230
+    ],
+    "post-107": [
       225,
       226,
       227
     ],
-    "post-107": [
+    "post-106": [
       222,
       223,
       224
     ],
-    "post-106": [
+    "post-105": [
       219,
       220,
       221
     ],
-    "post-105": [
+    "post-104": [
       216,
       217,
       218
     ],
-    "post-104": [
+    "post-103": [
       213,
       214,
       215
     ],
-    "post-103": [
-      210,
-      211,
-      212
-    ],
     "things-that-dont-disappear": [
-      390,
-      391,
-      392
+      393,
+      394,
+      395
     ],
     "how-to-create-memory-in-ai-agents": [
-      123,
-      124,
-      125
+      126,
+      127,
+      128
     ],
     "self-deconstruction-ai-replication": [
-      366,
-      367,
-      368
+      369,
+      370,
+      371
     ],
     "vibe-coding-ai-decentralization": [
-      417,
-      418,
-      419
+      420,
+      421,
+      422
     ],
     "internship-opportunity-at-hashed": [
-      138,
-      139,
-      140
+      141,
+      142,
+      143
     ],
     "korean-tech-ecosystem-api-access-issues": [
-      150,
-      151,
-      152
+      153,
+      154,
+      155
     ],
     "death-choices-aging-future-meaning": [
-      84,
-      85,
-      86
-    ],
-    "balaji-ghost-island-network-state": [
-      48,
-      49,
-      50
-    ],
-    "vibe-labs-seoul-edition-2026-judging": [
-      429,
-      430,
-      431
-    ],
-    "disappearing-titles-computers-history": [
       87,
       88,
       89
     ],
+    "balaji-ghost-island-network-state": [
+      51,
+      52,
+      53
+    ],
+    "vibe-labs-seoul-edition-2026-judging": [
+      432,
+      433,
+      434
+    ],
+    "disappearing-titles-computers-history": [
+      90,
+      91,
+      92
+    ],
     "uae-emergency-news-telegram-channel": [
-      402,
-      403,
-      404
+      405,
+      406,
+      407
     ],
     "can-i-go-ethihad-airlines-iran-conflict": [
-      60,
-      61,
-      62
-    ],
-    "chalk-prayer-in-soma-ai-critique": [
       63,
       64,
       65
     ],
+    "chalk-prayer-in-soma-ai-critique": [
+      66,
+      67,
+      68
+    ],
     "passport-wallet-weight-business-trip": [
-      204,
-      205,
-      206
+      207,
+      208,
+      209
     ],
     "memory-identity-ai-development": [
-      174,
-      175,
-      176
+      177,
+      178,
+      179
     ],
     "unknowns-in-modern-creation": [
-      411,
-      412,
-      413
+      414,
+      415,
+      416
     ],
     "ai-agent-standardization-battle": [
       27,
@@ -20789,14 +20947,14 @@
       8
     ],
     "vibe-labs-landing-page-creation": [
-      426,
-      427,
-      428
+      429,
+      430,
+      431
     ],
     "sano-godaddy-war": [
-      354,
-      355,
-      356
+      357,
+      358,
+      359
     ],
     "14-5-hours": [
       0,
@@ -20804,74 +20962,74 @@
       2
     ],
     "transistor-moment": [
-      399,
-      400,
-      401
+      402,
+      403,
+      404
     ],
     "web4-write-access": [
-      435,
-      436,
-      437
+      438,
+      439,
+      440
     ],
     "naming-the-universe": [
-      189,
-      190,
-      191
+      192,
+      193,
+      194
     ],
     "sano-intro": [
-      357,
-      358,
-      359
+      360,
+      361,
+      362
     ],
     "counting-assistant": [
-      78,
-      79,
-      80
+      81,
+      82,
+      83
     ],
     "uncertainty-machine": [
-      405,
-      406,
-      407
+      408,
+      409,
+      410
     ],
     "vibe-founders-era": [
+      426,
+      427,
+      428
+    ],
+    "vibe-coding-tip": [
       423,
       424,
       425
     ],
-    "vibe-coding-tip": [
-      420,
-      421,
-      422
-    ],
     "moltbot-anthropic-moat": [
-      183,
-      184,
-      185
+      186,
+      187,
+      188
     ],
     "overnight-success": [
-      201,
-      202,
-      203
+      204,
+      205,
+      206
     ],
     "bitcoin-energy": [
-      51,
-      52,
-      53
+      54,
+      55,
+      56
     ],
     "thought-speed": [
-      393,
-      394,
-      395
+      396,
+      397,
+      398
     ],
     "gemini-snow-bunny": [
-      114,
-      115,
-      116
+      117,
+      118,
+      119
     ],
     "figma-last-manual": [
-      108,
-      109,
-      110
+      111,
+      112,
+      113
     ],
     "ai-unbundling": [
       42,
@@ -20879,24 +21037,24 @@
       44
     ],
     "prompt-guard-dev": [
-      333,
-      334,
-      335
+      336,
+      337,
+      338
     ],
     "its-fun": [
-      144,
-      145,
-      146
+      147,
+      148,
+      149
     ],
     "click-theology": [
-      72,
-      73,
-      74
+      75,
+      76,
+      77
     ],
     "thank-you-mirror": [
-      381,
-      382,
-      383
+      384,
+      385,
+      386
     ],
     "ai-hires-ai": [
       30,
@@ -20904,14 +21062,14 @@
       32
     ],
     "majlis": [
-      165,
-      166,
-      167
+      168,
+      169,
+      170
     ],
     "rabbit-crypt-name": [
-      345,
-      346,
-      347
+      348,
+      349,
+      350
     ],
     "agentlinter-dev-log": [
       21,
@@ -20924,44 +21082,44 @@
       26
     ],
     "claude-md-english": [
+      72,
+      73,
+      74
+    ],
+    "mrinank-anthropic": [
+      189,
+      190,
+      191
+    ],
+    "tail-stopped": [
+      381,
+      382,
+      383
+    ],
+    "zeon-moltbook-vol1": [
+      444,
+      445,
+      446
+    ],
+    "ip-tvw": [
+      144,
+      145,
+      146
+    ],
+    "quantum-pirates": [
+      345,
+      346,
+      347
+    ],
+    "china-ai-frontier": [
       69,
       70,
       71
     ],
-    "mrinank-anthropic": [
-      186,
-      187,
-      188
-    ],
-    "tail-stopped": [
-      378,
-      379,
-      380
-    ],
-    "zeon-moltbook-vol1": [
-      441,
-      442,
-      443
-    ],
-    "ip-tvw": [
-      141,
-      142,
-      143
-    ],
-    "quantum-pirates": [
-      342,
-      343,
-      344
-    ],
-    "china-ai-frontier": [
-      66,
-      67,
-      68
-    ],
     "seedance-30": [
-      363,
-      364,
-      365
+      366,
+      367,
+      368
     ],
     "agent-siblings": [
       15,
@@ -20969,29 +21127,29 @@
       17
     ],
     "matchhz": [
-      168,
-      169,
-      170
+      171,
+      172,
+      173
     ],
     "dollar-two-faces": [
-      90,
-      91,
-      92
+      93,
+      94,
+      95
     ],
     "messenger-b2a": [
-      177,
-      178,
-      179
+      180,
+      181,
+      182
     ],
     "robot-goku-5000": [
-      351,
-      352,
-      353
+      354,
+      355,
+      356
     ],
     "hvl-fellows": [
-      129,
-      130,
-      131
+      132,
+      133,
+      134
     ],
     "agentic-org": [
       18,
@@ -21004,14 +21162,14 @@
       14
     ],
     "crypto-is-dead": [
-      81,
-      82,
-      83
+      84,
+      85,
+      86
     ],
     "rabbit-hole-intro": [
-      348,
-      349,
-      350
+      351,
+      352,
+      353
     ]
   },
   "overrides": {

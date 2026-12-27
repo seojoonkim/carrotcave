@@ -1,4 +1,50 @@
 {
+  "an-evening-taking-no-ones-word": {
+    "primaryTopics": [
+      "exploration"
+    ],
+    "secondaryTopics": [
+      "depth-deep",
+      "tag-AI",
+      "tag-과학",
+      "tag-검증"
+    ],
+    "questions": [
+      "exploration-reading-question"
+    ],
+    "claims": [
+      {
+        "id": "an-evening-taking-no-ones-word-c1",
+        "text": "지난 10월 논문을 토론하는 사이트에 익명 댓글 하나가 올라왔다.",
+        "stance": "asserts",
+        "evidence": "지난 10월 논문을 토론하는 사이트에 익명 댓글 하나가 올라왔다."
+      }
+    ],
+    "entities": [],
+    "methods": [
+      "close-reading"
+    ],
+    "motifs": [
+      "AI",
+      "과학",
+      "검증"
+    ],
+    "readerPrerequisites": [],
+    "readerOutcomes": [
+      "exploration"
+    ],
+    "reviewStatus": "approved",
+    "provenance": {
+      "generator": "deterministic-candidate-pipeline",
+      "signals": [
+        "content",
+        "tags",
+        "category",
+        "relatedSlugs",
+        "legacy-relations"
+      ]
+    }
+  },
   "the-north-star-is-not-the-brightest": {
     "primaryTopics": [
       "exploration"

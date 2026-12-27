@@ -26,6 +26,12 @@
     "description": "It’s hard to look at the price charts of the big crypto assets and not cringe. But it helps to look back to an earlier time, when a new sector was emerging, and understand what can happen. Amazon peaked in the Internet bubble in late 1999 at around $90/share. Almost two years later, at the […]",
     "image": "/media/link-previews/og-3a99582999e5.png"
   },
+  "https://blacklight.science/posts/papers-report-rng-data/": {
+    "kind": "link",
+    "title": "Hundreds of papers report randomly generated numbers as data",
+    "description": "In 500 published scientific papers, numbers presented as measured data match the outputs of random number generators.",
+    "image": "/media/link-previews/og-53d4356ca4bf.png"
+  },
   "https://clawdhub.com/skills/prompt-guard": {
     "kind": "link",
     "title": "prompt-guard — ClawHub",
@@ -226,6 +232,13 @@
     "title": "PokemonDev : AI가 포켓몬을 깰 수 있을까?",
     "description": "포켓몬 레드에서 초록마을까지. 에이전트 하네스를 깎고 AI가 정신 나가는 걸 같이 봅니다.",
     "image": "/media/link-previews/og-6ad80fc47401.jpg"
+  },
+  "https://pubpeer.com/publications/EFB5C468100FD85BE8CC935CC960F7": {
+    "kind": "link",
+    "title": "Towards a general-purpose foundation model for functional MRI analysis - PubPeer",
+    "siteName": "PubPeer",
+    "description": "15 comments on PubPeer. Published in Nature Biomedical Engineering, 2026.",
+    "image": "/media/link-previews/og-e1b22fca1e26.png"
   },
   "https://seojoonkim.medium.com/agentic-vc-a518ca24edba": {
     "kind": "link",

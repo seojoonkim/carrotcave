@@ -1,8 +1,25 @@
 {
-  "checkedAt": "2026-12-27T14:34:50.902Z",
+  "checkedAt": "2026-12-27T20:45:22.633Z",
   "source": "https://t.me/s/carrotcave",
   "base": "http://127.0.0.1:3187",
   "items": [
+    {
+      "id": 239,
+      "title": "누구의 말도 그대로 믿지 않는 저녁",
+      "slug": "an-evening-taking-no-ones-word",
+      "date": "2026-12-28",
+      "sourceDatetime": "2026-12-27T15:30:05+00:00",
+      "sourceUrl": "https://t.me/carrotcave/239",
+      "bodySha256Normalized": "fe3a05e9355e21226b4b8569473dfd88cfb53a8ee92a7a4e2a659c1737d5ecab",
+      "status": "live-verified",
+      "media": [
+        "/media/msg-239-0.jpg"
+      ],
+      "canonical": {
+        "/": 404,
+        "/en": 404
+      }
+    },
     {
       "id": 238,
       "title": "북극성은 가장 밝은 별이 아니다",
@@ -16,8 +33,8 @@
         "/media/msg-238-0.jpg"
       ],
       "canonical": {
-        "/": 404,
-        "/en": 404
+        "/": 200,
+        "/en": 200
       }
     },
     {
@@ -36,29 +53,25 @@
         "/": 200,
         "/en": 200
       }
-    },
-    {
-      "id": 236,
-      "title": "부산일과학고 1-2반 학생들은 왜 학원을 줄였는가",
-      "slug": "busan-science-high-class-cut-private-tutoring",
-      "date": "2026-11-28",
-      "sourceDatetime": "2026-11-28T14:24:18+00:00",
-      "sourceUrl": "https://t.me/carrotcave/236",
-      "bodySha256Normalized": "3d45bd841413defb92ba1f026c83d01cfd079ad56e2d10df225f61e8f39c5816",
-      "status": "live-verified",
-      "media": [
-        "/media/msg-236-0.jpg"
-      ],
-      "canonical": {
-        "/": 200,
-        "/en": 200
-      }
     }
   ],
   "viewports": [
     {
       "width": 390,
       "pages": [
+        {
+          "id": 239,
+          "status": 200,
+          "proseParagraphsVerified": 17,
+          "bodySha256": "fb8db0a4bba938dc7cb1a949a2896097b2aeb01956d0ff18fee146dc41c3d306",
+          "images": [
+            {
+              "src": "/media/msg-239-0.jpg",
+              "loaded": true
+            }
+          ],
+          "overflow": false
+        },
         {
           "id": 238,
           "status": 200,
@@ -80,19 +93,6 @@
           "images": [
             {
               "src": "/media/msg-237-0.jpg",
-              "loaded": true
-            }
-          ],
-          "overflow": false
-        },
-        {
-          "id": 236,
-          "status": 200,
-          "proseParagraphsVerified": 18,
-          "bodySha256": "fedeb55db44393403ea87072e29c5cc3f11c4b743d77ef5c617ac15d897fde9a",
-          "images": [
-            {
-              "src": "/media/msg-236-0.jpg",
               "loaded": true
             }
           ],
@@ -104,6 +104,19 @@
       "width": 1280,
       "pages": [
         {
+          "id": 239,
+          "status": 200,
+          "proseParagraphsVerified": 17,
+          "bodySha256": "632521f07afc03e760ac75543513176cdf50914c111ccf087ad49fb9d9906886",
+          "images": [
+            {
+              "src": "/media/msg-239-0.jpg",
+              "loaded": true
+            }
+          ],
+          "overflow": false
+        },
+        {
           "id": 238,
           "status": 200,
           "proseParagraphsVerified": 18,
@@ -128,29 +141,22 @@
             }
           ],
           "overflow": false
-        },
-        {
-          "id": 236,
-          "status": 200,
-          "proseParagraphsVerified": 18,
-          "bodySha256": "fedeb55db44393403ea87072e29c5cc3f11c4b743d77ef5c617ac15d897fde9a",
-          "images": [
-            {
-              "src": "/media/msg-236-0.jpg",
-              "loaded": true
-            }
-          ],
-          "overflow": false
         }
       ]
     }
   ],
   "needsDeploy": [
-    "#238 https://carrotcave.com/posts/the-north-star-is-not-the-brightest → 404",
-    "#238 https://carrotcave.com/en/posts/the-north-star-is-not-the-brightest → 404"
+    "#239 https://carrotcave.com/posts/an-evening-taking-no-ones-word → 404",
+    "#239 https://carrotcave.com/en/posts/an-evening-taking-no-ones-word → 404"
   ],
   "pageErrors": [],
   "assets": [
+    {
+      "path": "/media/msg-239-0.jpg",
+      "status": 200,
+      "sha256": "a1cf3f8c5628946628b54c1fb334aa8bee8bc9e40bd7712a40fac8d5f6e1698c",
+      "bytes": 62061
+    },
     {
       "path": "/media/msg-238-0.jpg",
       "status": 200,
@@ -162,12 +168,6 @@
       "status": 200,
       "sha256": "1d5f87a67aa85541bfccb156346a2b8f1c60314e801c496e0952fad5170a162b",
       "bytes": 95622
-    },
-    {
-      "path": "/media/msg-236-0.jpg",
-      "status": 200,
-      "sha256": "72f4c04b7cea54fb4a3b1434e47422d5e00d8d66e16e32baa0132d001f61b308",
-      "bytes": 94612
     }
   ]
 }

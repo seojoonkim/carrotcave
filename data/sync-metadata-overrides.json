@@ -497,6 +497,16 @@
       "검증"
     ]
   },
+  "239": {
+    "slug": "an-evening-taking-no-ones-word",
+    "title": "누구의 말도 그대로 믿지 않는 저녁",
+    "titleEn": "An Evening Taking No One’s Word",
+    "category": "탐험",
+    "depth": "deep",
+    "contentHash": "2301:2693698582",
+    "summary": "논문의 난수 데이터를 찾아낸 사례에서 출발해, AI 시대의 신뢰가 권위자의 이름보다 누구나 함께 확인할 수 있는 과정에 놓여야 함을 이야기한다.",
+    "tags": ["AI", "과학", "검증", "신뢰"]
+  },
   "238": {
     "slug": "the-north-star-is-not-the-brightest",
     "title": "북극성은 가장 밝은 별이 아니다",

@@ -1,5 +1,138 @@
 [
   {
+    "from": "an-evening-taking-no-ones-word",
+    "to": "when-the-fog-lifts-islands-become-ranges",
+    "type": "DEEPENS",
+    "strength": 0.7738,
+    "sourceClaimId": "an-evening-taking-no-ones-word-c1",
+    "sourceEvidence": "그는 누구나 참여할 수 있도록 검사 코드도 공개했다.",
+    "targetEvidence": "그런데 이제 지치지 않고 수만 가지 낱말을 지어 보고 버리는 AI가 사람 옆자리에 앉았다.",
+    "label": "「안개가 걷히면 섬들은 산맥이 된다」은 「누구의 말도 그대로 믿지 않는 저녁」의 문제를 더 깊이 파고든다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "tags",
+      "category"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 68,
+      "overlapTokens": [
+        "ai",
+        "ai가",
+        "ai는",
+        "com",
+        "검사",
+        "검증",
+        "검증하라",
+        "것이다",
+        "공개",
+        "공개되지",
+        "그는",
+        "그런"
+      ],
+      "titleOverlap": [
+        "말도",
+        "믿지"
+      ],
+      "sharedTags": [
+        "AI",
+        "검증"
+      ],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=68;titleOverlap=2;challengeSignal=false",
+    "status": "approved"
+  },
+  {
+    "from": "an-evening-taking-no-ones-word",
+    "to": "agent-era-branding-future",
+    "type": "REFRAMES",
+    "strength": 0.7309,
+    "sourceClaimId": "an-evening-taking-no-ones-word-c1",
+    "sourceEvidence": "지능의 다음 경쟁은 누가 더 많이 답하는지를 넘어 누구의 답이 검증을 견디는지에서 갈릴 것이다.",
+    "targetEvidence": "예를 들어 \"우리 에이전트는 지난 10만 건의 추천에서 환불률이 얼마나 낮았는가\", \"우리 자동 응답 시스템은 어떤 상황에서 반드시 사람에게 넘겼는가\", \"우리 브랜드의 AI는 어떤 기준에서는 절대 선을 넘지 않았는가\" 같은 기록이 쌓이는 것이다.",
+    "label": "「에이전트 시대, 브랜드는 무엇이 되는가」은 「누구의 말도 그대로 믿지 않는 저녁」의 주제를 다른 맥락에서 다시 바라본다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "tags",
+      "category"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 47,
+      "overlapTokens": [
+        "10",
+        "ai",
+        "ai가",
+        "ai는",
+        "trust",
+        "검증",
+        "것이다",
+        "공개",
+        "그때",
+        "넘어",
+        "누구의",
+        "누군가"
+      ],
+      "titleOverlap": [
+        "누구의",
+        "않는"
+      ],
+      "sharedTags": [
+        "AI",
+        "신뢰"
+      ],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=47;titleOverlap=2;challengeSignal=false",
+    "status": "approved"
+  },
+  {
+    "from": "an-evening-taking-no-ones-word",
+    "to": "intelligence-expiration-date",
+    "type": "DEEPENS",
+    "strength": 0.613,
+    "sourceClaimId": "an-evening-taking-no-ones-word-c1",
+    "sourceEvidence": "물론 AI도 검증의 대상이다.",
+    "targetEvidence": "오픈AI는 올해 상장을 접었고, 앤트로픽은 10월이던 상장을 11월로 미뤘다.",
+    "label": "「지능의 유통기한」은 「누구의 말도 그대로 믿지 않는 저녁」의 문제를 더 깊이 파고든다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "tags",
+      "category"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 64,
+      "overlapTokens": [
+        "10",
+        "11",
+        "ai",
+        "거친",
+        "검증",
+        "것이다",
+        "계속",
+        "공개",
+        "교과서",
+        "그대로",
+        "나왔다",
+        "남는다"
+      ],
+      "titleOverlap": [
+        "그대로",
+        "말도",
+        "않는",
+        "지능의"
+      ],
+      "sharedTags": [
+        "AI"
+      ],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=64;titleOverlap=4;challengeSignal=false",
+    "status": "approved"
+  },
+  {
     "from": "the-north-star-is-not-the-brightest",
     "to": "graph-engineering-ai-org",
     "type": "DEEPENS",
@@ -133,6 +266,50 @@
   },
   {
     "from": "when-the-fog-lifts-islands-become-ranges",
+    "to": "an-evening-taking-no-ones-word",
+    "type": "DEEPENS",
+    "strength": 0.7738,
+    "sourceClaimId": "when-the-fog-lifts-islands-become-ranges-c1",
+    "sourceEvidence": "그런데 이제 지치지 않고 수만 가지 낱말을 지어 보고 버리는 AI가 사람 옆자리에 앉았다.",
+    "targetEvidence": "그는 누구나 참여할 수 있도록 검사 코드도 공개했다.",
+    "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「안개가 걷히면 섬들은 산맥이 된다」의 문제를 더 깊이 파고든다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "tags",
+      "category"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 68,
+      "overlapTokens": [
+        "ai",
+        "ai가",
+        "ai는",
+        "com",
+        "검사",
+        "검증",
+        "검증하라",
+        "것이다",
+        "공개",
+        "공개되지",
+        "그는",
+        "그런"
+      ],
+      "titleOverlap": [
+        "말도",
+        "믿지"
+      ],
+      "sharedTags": [
+        "AI",
+        "검증"
+      ],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=68;titleOverlap=2;challengeSignal=false",
+    "status": "approved"
+  },
+  {
+    "from": "when-the-fog-lifts-islands-become-ranges",
     "to": "agentic-org",
     "type": "APPLIES",
     "strength": 0.5247,
@@ -215,49 +392,6 @@
       "sharedConcepts": []
     },
     "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=63;titleOverlap=2;challengeSignal=false",
-    "status": "approved"
-  },
-  {
-    "from": "when-the-fog-lifts-islands-become-ranges",
-    "to": "14-5-hours",
-    "type": "REFRAMES",
-    "strength": 0.517,
-    "sourceClaimId": "when-the-fog-lifts-islands-become-ranges-c1",
-    "sourceEvidence": "그런데 이제 지치지 않고 수만 가지 낱말을 지어 보고 버리는 AI가 사람 옆자리에 앉았다.",
-    "targetEvidence": "AI는 이미 그것을 아득히 넘어섰다.",
-    "label": "「아무도 지시하지 않은 14.5시간」은 「안개가 걷히면 섬들은 산맥이 된다」의 주제를 다른 맥락에서 다시 바라본다",
-    "source": "deterministic-candidate-pipeline",
-    "signals": [
-      "content",
-      "tags",
-      "category"
-    ],
-    "signalDetails": {
-      "lexicalOverlap": 65,
-      "overlapTokens": [
-        "20",
-        "ai",
-        "ai가",
-        "ai는",
-        "claude",
-        "가지",
-        "가지를",
-        "것이다",
-        "그는",
-        "그런데",
-        "남을",
-        "넘어섰다"
-      ],
-      "titleOverlap": [
-        "아무도",
-        "않은"
-      ],
-      "sharedTags": [
-        "AI"
-      ],
-      "sharedConcepts": []
-    },
-    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=65;titleOverlap=2;challengeSignal=false",
     "status": "approved"
   },
   {
@@ -797,6 +931,51 @@
   },
   {
     "from": "intelligence-expiration-date",
+    "to": "an-evening-taking-no-ones-word",
+    "type": "DEEPENS",
+    "strength": 0.613,
+    "sourceClaimId": "intelligence-expiration-date-c1",
+    "sourceEvidence": "오픈AI는 올해 상장을 접었고, 앤트로픽은 10월이던 상장을 11월로 미뤘다.",
+    "targetEvidence": "물론 AI도 검증의 대상이다.",
+    "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「지능의 유통기한」의 문제를 더 깊이 파고든다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "tags",
+      "category"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 64,
+      "overlapTokens": [
+        "10",
+        "11",
+        "ai",
+        "거친",
+        "검증",
+        "것이다",
+        "계속",
+        "공개",
+        "교과서",
+        "그대로",
+        "나왔다",
+        "남는다"
+      ],
+      "titleOverlap": [
+        "그대로",
+        "말도",
+        "않는",
+        "지능의"
+      ],
+      "sharedTags": [
+        "AI"
+      ],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=64;titleOverlap=4;challengeSignal=false",
+    "status": "approved"
+  },
+  {
+    "from": "intelligence-expiration-date",
     "to": "china-ai-frontier",
     "type": "REFRAMES",
     "strength": 0.5871,
@@ -880,49 +1059,6 @@
       "sharedConcepts": []
     },
     "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=68;titleOverlap=2;challengeSignal=false",
-    "status": "approved"
-  },
-  {
-    "from": "intelligence-expiration-date",
-    "to": "seong-jin-cho-chopin-waiting-for-the-next-note",
-    "type": "DEEPENS",
-    "strength": 0.4898,
-    "sourceClaimId": "intelligence-expiration-date-c1",
-    "sourceEvidence": "AI의 가격은 원래 빠르게 떨어져 왔다.",
-    "targetEvidence": "나도 요즘 AI로 곡을 만든다.",
-    "label": "「조성진의 쇼팽, 다음 음이 오기 전까지」은 「지능의 유통기한」의 문제를 더 깊이 파고든다",
-    "source": "deterministic-candidate-pipeline",
-    "signals": [
-      "content",
-      "tags",
-      "category"
-    ],
-    "signalDetails": {
-      "lexicalOverlap": 43,
-      "overlapTokens": [
-        "ai",
-        "ai의",
-        "가까이",
-        "것을",
-        "것이다",
-        "계속",
-        "그런데",
-        "나도",
-        "남는다",
-        "누군가",
-        "다만",
-        "다음"
-      ],
-      "titleOverlap": [
-        "다음",
-        "전까지"
-      ],
-      "sharedTags": [
-        "AI"
-      ],
-      "sharedConcepts": []
-    },
-    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=43;titleOverlap=2;challengeSignal=false",
     "status": "approved"
   },
   {
@@ -6018,41 +6154,42 @@
   },
   {
     "from": "post-178",
-    "to": "when-the-fog-lifts-islands-become-ranges",
+    "to": "an-evening-taking-no-ones-word",
     "type": "REFRAMES",
     "strength": 0.35,
     "sourceClaimId": "post-178-c1",
     "sourceEvidence": "문제는 봇의 존재가 아니라, 신원도 규칙도 없는 봇이다.\" 결국 Pokemondev.com Harness Hackathon이 던진 질문은 \"AI가 포켓몬을 대신 깰 수 있는가?\"보다 깊다.",
-    "targetEvidence": "AI가 넓혀 가는 세계가 사람에게서 멀어지기만 하는 것은 아닐지도 모른다.",
-    "label": "「안개가 걷히면 섬들은 산맥이 된다」은 「Pokemondev.com Harness Hackathon 후기」의 주제를 다른 맥락에서 다시 바라본다",
+    "targetEvidence": "물론 AI도 검증의 대상이다.",
+    "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「Pokemondev.com Harness Hackathon 후기」의 주제를 다른 맥락에서 다시 바라본다",
     "source": "deterministic-candidate-pipeline",
     "signals": [
       "content",
       "category"
     ],
     "signalDetails": {
-      "lexicalOverlap": 43,
+      "lexicalOverlap": 34,
       "overlapTokens": [
         "ai",
         "ai가",
+        "ai와",
         "com",
-        "가지를",
+        "같이",
         "검증",
         "것이다",
+        "결과를",
         "그렇게",
         "나왔다",
         "누군가",
-        "대신",
-        "말은",
-        "모든"
+        "대신"
       ],
       "titleOverlap": [
-        "com"
+        "com",
+        "않는"
       ],
       "sharedTags": [],
       "sharedConcepts": []
     },
-    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=43;titleOverlap=1;challengeSignal=false",
+    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=34;titleOverlap=2;challengeSignal=false",
     "status": "approved"
   },
   {
@@ -7109,6 +7246,48 @@
   },
   {
     "from": "post-153",
+    "to": "an-evening-taking-no-ones-word",
+    "type": "REFRAMES",
+    "strength": 0.3823,
+    "sourceClaimId": "post-153-c1",
+    "sourceEvidence": "꿈을 지키는 일이 곧 자아를 지키는 일이 되는 시대, 그 인프라를 누가 만드는가가 다음 10년의 헤게모니를 가져간다.",
+    "targetEvidence": "인류가 처음으로 80억 명의 질문을 연구에 쓸 수 있게 되는 것이다.",
+    "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「꿈을 생성하는 기계를 맞이하는 상상」의 주제를 다른 맥락에서 다시 바라본다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "category"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 60,
+      "overlapTokens": [
+        "10",
+        "80",
+        "com",
+        "것이다",
+        "결과가",
+        "결과를",
+        "그대로",
+        "남는다",
+        "남은",
+        "너무",
+        "누가",
+        "누구나"
+      ],
+      "titleOverlap": [
+        "그대로",
+        "누구의",
+        "상상",
+        "않는"
+      ],
+      "sharedTags": [],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=60;titleOverlap=4;challengeSignal=false",
+    "status": "approved"
+  },
+  {
+    "from": "post-153",
     "to": "14-5-hours",
     "type": "DEEPENS",
     "strength": 0.3807,
@@ -7147,45 +7326,6 @@
       "sharedConcepts": []
     },
     "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=76;titleOverlap=4;challengeSignal=false",
-    "status": "approved"
-  },
-  {
-    "from": "post-153",
-    "to": "how-to-test-intelligence-we-cannot-remove",
-    "type": "REFRAMES",
-    "strength": 0.35,
-    "sourceClaimId": "post-153-c1",
-    "sourceEvidence": "꿈을 지키는 일이 곧 자아를 지키는 일이 되는 시대, 그 인프라를 누가 만드는가가 다음 10년의 헤게모니를 가져간다.",
-    "targetEvidence": "지수곡선 위에서 지난 10년의 걸음으로 다음 10년을 재면 늘 늦는다.",
-    "label": "「벗을 수 없는 지능을 어떻게 시험할 것인가」은 「꿈을 생성하는 기계를 맞이하는 상상」의 주제를 다른 맥락에서 다시 바라본다",
-    "source": "deterministic-candidate-pipeline",
-    "signals": [
-      "content",
-      "category"
-    ],
-    "signalDetails": {
-      "lexicalOverlap": 55,
-      "overlapTokens": [
-        "10",
-        "10년",
-        "5년",
-        "갈린다",
-        "것이다",
-        "것인가",
-        "격차가",
-        "그날",
-        "그다음",
-        "그대로",
-        "년의",
-        "년이"
-      ],
-      "titleOverlap": [
-        "것인가"
-      ],
-      "sharedTags": [],
-      "sharedConcepts": []
-    },
-    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=55;titleOverlap=1;challengeSignal=false",
     "status": "approved"
   },
   {
@@ -7410,41 +7550,43 @@
   },
   {
     "from": "post-151",
-    "to": "how-to-test-intelligence-we-cannot-remove",
+    "to": "an-evening-taking-no-ones-word",
     "type": "REFRAMES",
-    "strength": 0.35,
+    "strength": 0.3718,
     "sourceClaimId": "post-151-c1",
     "sourceEvidence": "상위 10퍼센트는 AI를 부리고, 하위 50퍼센트는 AI가 아직 닿지 않는 몸 쓰는 일을 한다.",
-    "targetEvidence": "2030년의 어느 자격시험장은 이럴 것이다.",
-    "label": "「벗을 수 없는 지능을 어떻게 시험할 것인가」은 「정체성의 반감기를 맞이하는 상상」의 주제를 다른 맥락에서 다시 바라본다",
+    "targetEvidence": "AI는 그 비용을 빠르게 낮추고 있다.",
+    "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「정체성의 반감기를 맞이하는 상상」의 주제를 다른 맥락에서 다시 바라본다",
     "source": "deterministic-candidate-pipeline",
     "signals": [
       "content",
       "category"
     ],
     "signalDetails": {
-      "lexicalOverlap": 76,
+      "lexicalOverlap": 56,
       "overlapTokens": [
         "10",
-        "20",
-        "2030",
-        "2030년",
-        "5년",
         "ai",
         "ai가",
         "ai는",
         "ai를",
-        "ai에",
-        "가르친다",
-        "감독관"
+        "ai와",
+        "같이",
+        "것이다",
+        "그는",
+        "그대로",
+        "그렇게",
+        "논문의"
       ],
       "titleOverlap": [
-        "어떻게"
+        "그대로",
+        "상상",
+        "않는"
       ],
       "sharedTags": [],
       "sharedConcepts": []
     },
-    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=76;titleOverlap=1;challengeSignal=false",
+    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=56;titleOverlap=3;challengeSignal=false",
     "status": "approved"
   },
   {
@@ -8584,42 +8726,43 @@
   },
   {
     "from": "post-141",
-    "to": "kpop-next-chapter-ip-and-fandom",
+    "to": "an-evening-taking-no-ones-word",
     "type": "REFRAMES",
-    "strength": 0.35,
+    "strength": 0.3629,
     "sourceClaimId": "post-141-c1",
     "sourceEvidence": "Sora는 한때 OpenAI가 텍스트를 넘어 영상까지 지배할 수 있다는 야심의 상징이었다.",
-    "targetEvidence": "그런데 IT와 AI, 블록체인이 그 구조를 무너뜨렸습니다.",
-    "label": "「K-POP의 다음 챕터, IP와 팬덤: 모드하우스 정병기 대표, SM엔터테인먼트 이성수 대표와의 대화」은 「왕관이 콘센트가 되는 순간」의 주제를 다른 맥락에서 다시 바라본다",
+    "targetEvidence": "지능의 다음 경쟁은 누가 더 많이 답하는지를 넘어 누구의 답이 검증을 견디는지에서 갈릴 것이다.",
+    "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「왕관이 콘센트가 되는 순간」의 주제를 다른 맥락에서 다시 바라본다",
     "source": "deterministic-candidate-pipeline",
     "signals": [
       "content",
       "category"
     ],
     "signalDetails": {
-      "lexicalOverlap": 50,
+      "lexicalOverlap": 48,
       "overlapTokens": [
-        "12",
         "15",
-        "20",
         "ai",
-        "것을",
-        "결국",
-        "그런데",
-        "그렇다면",
+        "것이다",
+        "나왔다",
+        "남는다",
         "너무",
         "넘어",
+        "놀라운",
+        "누군가",
         "다음",
-        "동안"
+        "답을",
+        "답이"
       ],
       "titleOverlap": [
-        "다음",
-        "되는"
+        "되는",
+        "순간",
+        "않는"
       ],
       "sharedTags": [],
       "sharedConcepts": []
     },
-    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=50;titleOverlap=2;challengeSignal=false",
+    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=48;titleOverlap=3;challengeSignal=false",
     "status": "approved"
   },
   {
@@ -11752,6 +11895,47 @@
   },
   {
     "from": "death-choices-aging-future-meaning",
+    "to": "an-evening-taking-no-ones-word",
+    "type": "REFRAMES",
+    "strength": 0.3596,
+    "sourceClaimId": "death-choices-aging-future-meaning-c1",
+    "sourceEvidence": "다만 이유는 달라질 것이다.",
+    "targetEvidence": "데이터는 측정되는 순간 시간과 출처가 함께 기록되고, 나중에 고치면 고친 흔적도 남는다.",
+    "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「천 년을 살면, 무엇 때문에 죽을까」의 주제를 다른 맥락에서 다시 바라본다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "category"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 44,
+      "overlapTokens": [
+        "것이다",
+        "계속",
+        "그는",
+        "그때",
+        "나중에",
+        "너무",
+        "넘어",
+        "누군가",
+        "다만",
+        "다음",
+        "데이터",
+        "되는"
+      ],
+      "titleOverlap": [
+        "때문에",
+        "않는",
+        "저녁"
+      ],
+      "sharedTags": [],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=44;titleOverlap=3;challengeSignal=false",
+    "status": "approved"
+  },
+  {
+    "from": "death-choices-aging-future-meaning",
     "to": "prompting-ability-as-new-power",
     "type": "DEEPENS",
     "strength": 0.3536,
@@ -11789,46 +11973,6 @@
       "sharedConcepts": []
     },
     "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=51;titleOverlap=3;challengeSignal=false",
-    "status": "approved"
-  },
-  {
-    "from": "death-choices-aging-future-meaning",
-    "to": "shopping-before-customers-arrive",
-    "type": "REFRAMES",
-    "strength": 0.35,
-    "sourceClaimId": "death-choices-aging-future-meaning-c1",
-    "sourceEvidence": "다만 이유는 달라질 것이다.",
-    "targetEvidence": "고객이 보낸 AI를 거절하는 동안, 고객을 이해하고 다음 구매를 제안할 기회까지 다른 회사에 넘기는 일이다.",
-    "label": "「손님이 오기 전에 끝난 쇼핑」은 「천 년을 살면, 무엇 때문에 죽을까」의 주제를 다른 맥락에서 다시 바라본다",
-    "source": "deterministic-candidate-pipeline",
-    "signals": [
-      "content",
-      "category"
-    ],
-    "signalDetails": {
-      "lexicalOverlap": 47,
-      "overlapTokens": [
-        "것이다",
-        "결정",
-        "계속",
-        "과정을",
-        "그때는",
-        "그런데",
-        "다만",
-        "다음",
-        "동안",
-        "들여",
-        "때문에",
-        "만든"
-      ],
-      "titleOverlap": [
-        "때문에",
-        "전에"
-      ],
-      "sharedTags": [],
-      "sharedConcepts": []
-    },
-    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=47;titleOverlap=2;challengeSignal=false",
     "status": "approved"
   },
   {
@@ -12486,13 +12630,13 @@
   },
   {
     "from": "chalk-prayer-in-soma-ai-critique",
-    "to": "seong-jin-cho-chopin-waiting-for-the-next-note",
+    "to": "an-evening-taking-no-ones-word",
     "type": "REFRAMES",
-    "strength": 0.4829,
+    "strength": 0.491,
     "sourceClaimId": "chalk-prayer-in-soma-ai-critique-c1",
-    "sourceEvidence": "\"인류는 무엇을 잃어버렸기에 기술 기업의 문 앞에 무릎을 꿇었으며, 그 기업은 끝내 그 신뢰를 감당했는가.\" 분필은 이미 지워졌고, 수십억 달러짜리 전광판들이 밤새 AI의 미래를 밝히는 이 도시에서, 가장 오래 남을 질문만 콘크리트 밑에 스며들어 아직 마르지 않았다.",
-    "targetEvidence": "혹시 AI가 내가 끝내 풀지 못한 질문에 답한다면.",
-    "label": "「조성진의 쇼팽, 다음 음이 오기 전까지」은 「길바닥에 쓰여진 분필의 기도」의 주제를 다른 맥락에서 다시 바라본다",
+    "sourceEvidence": "언어는 그렇게 폭력의 대상을 합법화한다.",
+    "targetEvidence": "의심스러운 논문을 가려내는 일은 AI가 도왔다.",
+    "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「길바닥에 쓰여진 분필의 기도」의 주제를 다른 맥락에서 다시 바라본다",
     "source": "deterministic-candidate-pipeline",
     "signals": [
       "content",
@@ -12500,31 +12644,31 @@
       "category"
     ],
     "signalDetails": {
-      "lexicalOverlap": 41,
+      "lexicalOverlap": 44,
       "overlapTokens": [
+        "10",
+        "9일",
         "ai",
         "ai가",
-        "ai의",
-        "것과",
+        "ai를",
         "것이다",
-        "그런데",
+        "그는",
         "그렇게",
-        "기대와",
-        "기대의",
-        "끝내",
+        "기록",
+        "내는",
         "다음",
-        "될까"
+        "대상"
       ],
       "titleOverlap": [
-        "다음",
-        "오기"
+        "믿지",
+        "않는"
       ],
       "sharedTags": [
         "AI"
       ],
       "sharedConcepts": []
     },
-    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=41;titleOverlap=2;challengeSignal=false",
+    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=44;titleOverlap=2;challengeSignal=false",
     "status": "approved"
   },
   {
@@ -13621,6 +13765,47 @@
   },
   {
     "from": "transistor-moment",
+    "to": "an-evening-taking-no-ones-word",
+    "type": "REFRAMES",
+    "strength": 0.3552,
+    "sourceClaimId": "transistor-moment-c1",
+    "sourceEvidence": "AI도 똑같은 길을 갈 것이다.",
+    "targetEvidence": "물론 AI도 검증의 대상이다.",
+    "label": "「누구의 말도 그대로 믿지 않는 저녁」은 「트랜지스터의 순간」의 주제를 다른 맥락에서 다시 바라본다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "category"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 42,
+      "overlapTokens": [
+        "10",
+        "500",
+        "ai",
+        "ai가",
+        "ai는",
+        "ai도",
+        "ai를",
+        "ai와",
+        "것이다",
+        "계속",
+        "그대로",
+        "그때"
+      ],
+      "titleOverlap": [
+        "그대로",
+        "순간",
+        "않는"
+      ],
+      "sharedTags": [],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=mid;targetDepth=deep;dateDirection=newer;lexicalOverlap=42;titleOverlap=3;challengeSignal=false",
+    "status": "approved"
+  },
+  {
+    "from": "transistor-moment",
     "to": "disappearing-titles-computers-history",
     "type": "DEEPENS",
     "strength": 0.3548,
@@ -13658,47 +13843,6 @@
       "sharedConcepts": []
     },
     "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=mid;targetDepth=deep;dateDirection=newer;lexicalOverlap=52;titleOverlap=3;challengeSignal=false",
-    "status": "approved"
-  },
-  {
-    "from": "transistor-moment",
-    "to": "700-ai-agents-found-each-other",
-    "type": "REFRAMES",
-    "strength": 0.35,
-    "sourceClaimId": "transistor-moment-c1",
-    "sourceEvidence": "AI도 똑같은 길을 갈 것이다.",
-    "targetEvidence": "모든 서버는 정상이고 모든 계약에는 서명이 있을 것이다.",
-    "label": "「700개의 AI가 서로를 발견한 날」은 「트랜지스터의 순간」의 주제를 다른 맥락에서 다시 바라본다",
-    "source": "deterministic-candidate-pipeline",
-    "signals": [
-      "content",
-      "category"
-    ],
-    "signalDetails": {
-      "lexicalOverlap": 43,
-      "overlapTokens": [
-        "200",
-        "ai",
-        "ai가",
-        "가는",
-        "것이다",
-        "계속",
-        "기억",
-        "나오자",
-        "네트워크",
-        "답을",
-        "많이",
-        "모든"
-      ],
-      "titleOverlap": [
-        "ai",
-        "ai가",
-        "순간"
-      ],
-      "sharedTags": [],
-      "sharedConcepts": []
-    },
-    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=mid;targetDepth=deep;dateDirection=newer;lexicalOverlap=43;titleOverlap=3;challengeSignal=false",
     "status": "approved"
   },
   {
