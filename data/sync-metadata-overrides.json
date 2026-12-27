@@ -496,5 +496,19 @@
       "수학",
       "검증"
     ]
+  },
+  "238": {
+    "slug": "the-north-star-is-not-the-brightest",
+    "title": "북극성은 가장 밝은 별이 아니다",
+    "titleEn": "The North Star Is Not the Brightest",
+    "category": "탐험",
+    "depth": "deep",
+    "contentHash": "2585:1604249323",
+    "summary": "최고의 지능이 널리 퍼진 뒤에는 무엇을 위해 쓸지 함께 정해야 한다. 북극성과 공동의 채점표를 통해 모두를 위한 AI 거버넌스의 가능성을 묻는다.",
+    "tags": [
+      "AI",
+      "거버넌스",
+      "지능"
+    ]
   }
 }

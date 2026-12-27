@@ -1,8 +1,42 @@
 {
-  "checkedAt": "2026-11-30T16:26:13.079Z",
+  "checkedAt": "2026-12-27T14:34:50.902Z",
   "source": "https://t.me/s/carrotcave",
   "base": "http://127.0.0.1:3187",
   "items": [
+    {
+      "id": 238,
+      "title": "북극성은 가장 밝은 별이 아니다",
+      "slug": "the-north-star-is-not-the-brightest",
+      "date": "2026-12-27",
+      "sourceDatetime": "2026-12-27T10:19:49+00:00",
+      "sourceUrl": "https://t.me/carrotcave/238",
+      "bodySha256Normalized": "4ca236c40378f15e984a155f1b12f32560d57a8d0541af12ba39d7cf5cbfa657",
+      "status": "live-verified",
+      "media": [
+        "/media/msg-238-0.jpg"
+      ],
+      "canonical": {
+        "/": 404,
+        "/en": 404
+      }
+    },
+    {
+      "id": 237,
+      "title": "안개가 걷히면 섬들은 산맥이 된다",
+      "slug": "when-the-fog-lifts-islands-become-ranges",
+      "date": "2026-12-10",
+      "sourceDatetime": "2026-12-10T03:40:31+00:00",
+      "sourceUrl": "https://t.me/carrotcave/237",
+      "bodySha256Normalized": "f90de9f6a08dca509ddb1f95282ce60957ca966c7c515b61616f7a8078103f7e",
+      "status": "live-verified",
+      "media": [
+        "/media/msg-237-0.jpg"
+      ],
+      "canonical": {
+        "/": 200,
+        "/en": 200
+      }
+    },
     {
       "id": 236,
       "title": "부산일과학고 1-2반 학생들은 왜 학원을 줄였는가",
@@ -19,46 +53,38 @@
         "/": 200,
         "/en": 200
       }
-    },
-    {
-      "id": 235,
-      "title": "식지 않는 메아리",
-      "slug": "echoes-that-stay-warm",
-      "date": "2026-11-15",
-      "sourceDatetime": "2026-11-15T05:36:01+00:00",
-      "sourceUrl": "https://t.me/carrotcave/235",
-      "bodySha256Normalized": "037cce2d0a6dcbadeac2c6943e61b5adcab5d7449d5fe1594f24438acc73c529",
-      "status": "live-verified",
-      "media": [
-        "/media/msg-235-0.jpg"
-      ],
-      "canonical": {
-        "/": 200,
-        "/en": 200
-      }
-    },
-    {
-      "id": 234,
-      "title": "벗을 수 없는 지능을 어떻게 시험할 것인가",
-      "slug": "how-to-test-intelligence-we-cannot-remove",
-      "date": "2026-11-13",
-      "sourceDatetime": "2026-11-13T05:57:44+00:00",
-      "sourceUrl": "https://t.me/carrotcave/234",
-      "bodySha256Normalized": "eb75ece58bc5804e43cd5a1fff3822db40532ed5787c6f8458342458bcb74904",
-      "status": "live-verified",
-      "media": [
-        "/media/msg-234-0.jpg"
-      ],
-      "canonical": {
-        "/": 200,
-        "/en": 200
-      }
     }
   ],
   "viewports": [
     {
       "width": 390,
       "pages": [
+        {
+          "id": 238,
+          "status": 200,
+          "proseParagraphsVerified": 18,
+          "bodySha256": "082c3b652778bf49637e2ad6b99cc2ddefc9367e293ef3b9450c57a092d21913",
+          "images": [
+            {
+              "src": "/media/msg-238-0.jpg",
+              "loaded": true
+            }
+          ],
+          "overflow": false
+        },
+        {
+          "id": 237,
+          "status": 200,
+          "proseParagraphsVerified": 15,
+          "bodySha256": "23593c3fcbb0a3ad2a1c1da727b4f5d6a0487c1221e42d2f9bf7bdf9591d90c4",
+          "images": [
+            {
+              "src": "/media/msg-237-0.jpg",
+              "loaded": true
+            }
+          ],
+          "overflow": false
+        },
         {
           "id": 236,
           "status": 200,
@@ -67,32 +93,6 @@
           "images": [
             {
               "src": "/media/msg-236-0.jpg",
-              "loaded": true
-            }
-          ],
-          "overflow": false
-        },
-        {
-          "id": 235,
-          "status": 200,
-          "proseParagraphsVerified": 83,
-          "bodySha256": "af3836ecd49e17ec67c09b0983bd9b38a3cb9a2afb17b763833c02b28c5035e8",
-          "images": [
-            {
-              "src": "/media/msg-235-0.jpg",
-              "loaded": true
-            }
-          ],
-          "overflow": false
-        },
-        {
-          "id": 234,
-          "status": 200,
-          "proseParagraphsVerified": 15,
-          "bodySha256": "3dd693135b20c9919d022a1cfae0661bcd9cd2431d7cbdca0de570fadc7353a2",
-          "images": [
-            {
-              "src": "/media/msg-234-0.jpg",
               "loaded": true
             }
           ],
@@ -104,6 +104,32 @@
       "width": 1280,
       "pages": [
         {
+          "id": 238,
+          "status": 200,
+          "proseParagraphsVerified": 18,
+          "bodySha256": "082c3b652778bf49637e2ad6b99cc2ddefc9367e293ef3b9450c57a092d21913",
+          "images": [
+            {
+              "src": "/media/msg-238-0.jpg",
+              "loaded": true
+            }
+          ],
+          "overflow": false
+        },
+        {
+          "id": 237,
+          "status": 200,
+          "proseParagraphsVerified": 15,
+          "bodySha256": "23593c3fcbb0a3ad2a1c1da727b4f5d6a0487c1221e42d2f9bf7bdf9591d90c4",
+          "images": [
+            {
+              "src": "/media/msg-237-0.jpg",
+              "loaded": true
+            }
+          ],
+          "overflow": false
+        },
+        {
           "id": 236,
           "status": 200,
           "proseParagraphsVerified": 18,
@@ -115,56 +141,33 @@
             }
           ],
           "overflow": false
-        },
-        {
-          "id": 235,
-          "status": 200,
-          "proseParagraphsVerified": 83,
-          "bodySha256": "af3836ecd49e17ec67c09b0983bd9b38a3cb9a2afb17b763833c02b28c5035e8",
-          "images": [
-            {
-              "src": "/media/msg-235-0.jpg",
-              "loaded": true
-            }
-          ],
-          "overflow": false
-        },
-        {
-          "id": 234,
-          "status": 200,
-          "proseParagraphsVerified": 15,
-          "bodySha256": "3dd693135b20c9919d022a1cfae0661bcd9cd2431d7cbdca0de570fadc7353a2",
-          "images": [
-            {
-              "src": "/media/msg-234-0.jpg",
-              "loaded": true
-            }
-          ],
-          "overflow": false
         }
       ]
     }
   ],
-  "needsDeploy": [],
+  "needsDeploy": [
+    "#238 https://carrotcave.com/posts/the-north-star-is-not-the-brightest → 404",
+    "#238 https://carrotcave.com/en/posts/the-north-star-is-not-the-brightest → 404"
+  ],
   "pageErrors": [],
   "assets": [
+    {
+      "path": "/media/msg-238-0.jpg",
+      "status": 200,
+      "sha256": "fab840689b139360545b3bf18cbc62d782500a1dd37ffb4a6cb3694f8d4f7c71",
+      "bytes": 97963
+    },
+    {
+      "path": "/media/msg-237-0.jpg",
+      "status": 200,
+      "sha256": "1d5f87a67aa85541bfccb156346a2b8f1c60314e801c496e0952fad5170a162b",
+      "bytes": 95622
+    },
     {
       "path": "/media/msg-236-0.jpg",
       "status": 200,
       "sha256": "72f4c04b7cea54fb4a3b1434e47422d5e00d8d66e16e32baa0132d001f61b308",
       "bytes": 94612
-    },
-    {
-      "path": "/media/msg-235-0.jpg",
-      "status": 200,
-      "sha256": "c23f0847739d623cc3fd73a7f68ede7bbb1cc6da1e7e99c0092dc3c205e1ee9f",
-      "bytes": 82120
-    },
-    {
-      "path": "/media/msg-234-0.jpg",
-      "status": 200,
-      "sha256": "d8f67cb1cbb3379437e5417de8bb9e9476c564880572617ae41f71ab82ae2045",
-      "bytes": 62825
     }
   ]
 }

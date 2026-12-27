@@ -1,4 +1,50 @@
 {
+  "the-north-star-is-not-the-brightest": {
+    "primaryTopics": [
+      "exploration"
+    ],
+    "secondaryTopics": [
+      "depth-deep",
+      "tag-AI",
+      "tag-거버넌스",
+      "tag-지능"
+    ],
+    "questions": [
+      "exploration-reading-question"
+    ],
+    "claims": [
+      {
+        "id": "the-north-star-is-not-the-brightest-c1",
+        "text": "연말을 앞두고 AI에 대한 우울한 예측이 많다.",
+        "stance": "asserts",
+        "evidence": "연말을 앞두고 AI에 대한 우울한 예측이 많다."
+      }
+    ],
+    "entities": [],
+    "methods": [
+      "close-reading"
+    ],
+    "motifs": [
+      "AI",
+      "거버넌스",
+      "지능"
+    ],
+    "readerPrerequisites": [],
+    "readerOutcomes": [
+      "exploration"
+    ],
+    "reviewStatus": "approved",
+    "provenance": {
+      "generator": "deterministic-candidate-pipeline",
+      "signals": [
+        "content",
+        "tags",
+        "category",
+        "relatedSlugs",
+        "legacy-relations"
+      ]
+    }
+  },
   "when-the-fog-lifts-islands-become-ranges": {
     "primaryTopics": [
       "exploration"

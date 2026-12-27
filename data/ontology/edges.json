@@ -1,5 +1,137 @@
 [
   {
+    "from": "the-north-star-is-not-the-brightest",
+    "to": "graph-engineering-ai-org",
+    "type": "DEEPENS",
+    "strength": 0.5791,
+    "sourceClaimId": "the-north-star-is-not-the-brightest-c1",
+    "sourceEvidence": "올해 7월에는 제네바에서 유엔의 첫 AI 거버넌스 대화가 열렸다.",
+    "targetEvidence": "내가 만든 AI 조직에서 모두가 같은 답을 내놓을 때도, 끝까지 \"아니다\"라고 말할 수 있는 것은 무엇인가?",
+    "label": "「그래프 엔지니어링의 진짜 함의: AI는 자신의 조직 구조까지 바꾸기 시작했다」은 「북극성은 가장 밝은 별이 아니다」의 문제를 더 깊이 파고든다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "tags",
+      "category"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 48,
+      "overlapTokens": [
+        "ai",
+        "거버넌스",
+        "것을",
+        "것이다",
+        "그래도",
+        "끝까지",
+        "내는",
+        "누가",
+        "달라진다",
+        "답을",
+        "대화",
+        "따라"
+      ],
+      "titleOverlap": [
+        "ai",
+        "시작",
+        "아니다"
+      ],
+      "sharedTags": [
+        "거버넌스"
+      ],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=48;titleOverlap=3;challengeSignal=false",
+    "status": "approved"
+  },
+  {
+    "from": "the-north-star-is-not-the-brightest",
+    "to": "unknowns-in-modern-creation",
+    "type": "REFRAMES",
+    "strength": 0.5677,
+    "sourceClaimId": "the-north-star-is-not-the-brightest-c1",
+    "sourceEvidence": "연말을 앞두고 AI에 대한 우울한 예측이 많다.",
+    "targetEvidence": "사람들이 자기가 만드는 것을 이해하지 못한 채로 만들기 시작한 것이다.",
+    "label": "「모르는 것을 모르는 채로 만드는 시대」은 「북극성은 가장 밝은 별이 아니다」의 주제를 다른 맥락에서 다시 바라본다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "tags",
+      "category"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 43,
+      "overlapTokens": [
+        "100",
+        "ai",
+        "openai",
+        "것을",
+        "것이다",
+        "공개",
+        "그것이",
+        "끝에서",
+        "들여다보고",
+        "만드는",
+        "만에",
+        "말을"
+      ],
+      "titleOverlap": [
+        "것을",
+        "만드는",
+        "아니다"
+      ],
+      "sharedTags": [
+        "AI"
+      ],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=43;titleOverlap=3;challengeSignal=false",
+    "status": "approved"
+  },
+  {
+    "from": "the-north-star-is-not-the-brightest",
+    "to": "china-ai-frontier",
+    "type": "REFRAMES",
+    "strength": 0.5535,
+    "sourceClaimId": "the-north-star-is-not-the-brightest-c1",
+    "sourceEvidence": "올해 영국 AI보안연구소가 사이버 능력을 재 보니 공개 모델은 닫힌 최고 모델을 넉 달에서 일곱 달 차이로 뒤쫓고 있었다.",
+    "targetEvidence": "\"AI의 병목은 결국 전기다.",
+    "label": "「중국 프론티어 모델들이 세상을 잡아먹기 시작했다」은 「북극성은 가장 밝은 별이 아니다」의 주제를 다른 맥락에서 다시 바라본다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "tags",
+      "category"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 25,
+      "overlapTokens": [
+        "100",
+        "ai",
+        "거의",
+        "결국",
+        "그런데",
+        "누가",
+        "똑똑한",
+        "만들",
+        "만에",
+        "많다",
+        "모델",
+        "모델은"
+      ],
+      "titleOverlap": [
+        "세상을",
+        "시작",
+        "아니다"
+      ],
+      "sharedTags": [
+        "AI"
+      ],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=mid;dateDirection=older;lexicalOverlap=25;titleOverlap=3;challengeSignal=false",
+    "status": "approved"
+  },
+  {
     "from": "when-the-fog-lifts-islands-become-ranges",
     "to": "agentic-org",
     "type": "APPLIES",
@@ -709,6 +841,49 @@
   },
   {
     "from": "intelligence-expiration-date",
+    "to": "the-north-star-is-not-the-brightest",
+    "type": "DEEPENS",
+    "strength": 0.5319,
+    "sourceClaimId": "intelligence-expiration-date-c1",
+    "sourceEvidence": "2021년 GPT-3급 모델로 100만 토큰을 쓰려면 60달러가 들었는데, 5년 만에 천분의 일이 됐다.",
+    "targetEvidence": "몇 회사만 펜을 쥐면 모두가 100점짜리 지능을 받아도 남이 낸 시험을 치른다.",
+    "label": "「북극성은 가장 밝은 별이 아니다」은 「지능의 유통기한」의 문제를 더 깊이 파고든다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "tags",
+      "category"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 68,
+      "overlapTokens": [
+        "10",
+        "100",
+        "ai",
+        "gpt",
+        "가까이",
+        "가는",
+        "것을",
+        "것이다",
+        "공개",
+        "그래도",
+        "그런데",
+        "길은"
+      ],
+      "titleOverlap": [
+        "아니다",
+        "지능의"
+      ],
+      "sharedTags": [
+        "AI"
+      ],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=68;titleOverlap=2;challengeSignal=false",
+    "status": "approved"
+  },
+  {
+    "from": "intelligence-expiration-date",
     "to": "seong-jin-cho-chopin-waiting-for-the-next-note",
     "type": "DEEPENS",
     "strength": 0.4898,
@@ -748,49 +923,6 @@
       "sharedConcepts": []
     },
     "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=43;titleOverlap=2;challengeSignal=false",
-    "status": "approved"
-  },
-  {
-    "from": "intelligence-expiration-date",
-    "to": "unknowns-in-modern-creation",
-    "type": "REFRAMES",
-    "strength": 0.4822,
-    "sourceClaimId": "intelligence-expiration-date-c1",
-    "sourceEvidence": "구글과 오픈AI의 비슷한 점수대 모델들도 20배에서 40배를 쓰고, 클로드 페이블 5의 가장 비싼 설정은 100배 넘게 쓰고도 점수가 더 낮다.",
-    "targetEvidence": "AI는 이제 다음 세대 AI의 아키텍처를 스스로 제안하고, 자신의 학습 데이터를 스스로 생성한다.",
-    "label": "「모르는 것을 모르는 채로 만드는 시대」은 「지능의 유통기한」의 주제를 다른 맥락에서 다시 바라본다",
-    "source": "deterministic-candidate-pipeline",
-    "signals": [
-      "content",
-      "tags",
-      "category"
-    ],
-    "signalDetails": {
-      "lexicalOverlap": 46,
-      "overlapTokens": [
-        "100",
-        "50",
-        "60",
-        "ai",
-        "ai의",
-        "것을",
-        "것이다",
-        "공개",
-        "교과서",
-        "년에서",
-        "누군가",
-        "다음"
-      ],
-      "titleOverlap": [
-        "것을",
-        "만드는"
-      ],
-      "sharedTags": [
-        "AI"
-      ],
-      "sharedConcepts": []
-    },
-    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=46;titleOverlap=2;challengeSignal=false",
     "status": "approved"
   },
   {
@@ -3384,6 +3516,50 @@
   },
   {
     "from": "graph-engineering-ai-org",
+    "to": "the-north-star-is-not-the-brightest",
+    "type": "DEEPENS",
+    "strength": 0.5791,
+    "sourceClaimId": "graph-engineering-ai-org-c1",
+    "sourceEvidence": "내가 만든 AI 조직에서 모두가 같은 답을 내놓을 때도, 끝까지 \"아니다\"라고 말할 수 있는 것은 무엇인가?",
+    "targetEvidence": "올해 7월에는 제네바에서 유엔의 첫 AI 거버넌스 대화가 열렸다.",
+    "label": "「북극성은 가장 밝은 별이 아니다」은 「그래프 엔지니어링의 진짜 함의: AI는 자신의 조직 구조까지 바꾸기 시작했다」의 문제를 더 깊이 파고든다",
+    "source": "deterministic-candidate-pipeline",
+    "signals": [
+      "content",
+      "tags",
+      "category"
+    ],
+    "signalDetails": {
+      "lexicalOverlap": 48,
+      "overlapTokens": [
+        "ai",
+        "거버넌스",
+        "것을",
+        "것이다",
+        "그래도",
+        "끝까지",
+        "내는",
+        "누가",
+        "달라진다",
+        "답을",
+        "대화",
+        "따라"
+      ],
+      "titleOverlap": [
+        "ai",
+        "시작",
+        "아니다"
+      ],
+      "sharedTags": [
+        "거버넌스"
+      ],
+      "sharedConcepts": []
+    },
+    "typeBasis": "signals=content+tags+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=48;titleOverlap=3;challengeSignal=false",
+    "status": "approved"
+  },
+  {
+    "from": "graph-engineering-ai-org",
     "to": "post-195",
     "type": "DEEPENS",
     "strength": 0.4324,
@@ -3426,51 +3602,6 @@
       ]
     },
     "typeBasis": "signals=content+category+concept-agent;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=100;titleOverlap=5;challengeSignal=false",
-    "status": "approved"
-  },
-  {
-    "from": "graph-engineering-ai-org",
-    "to": "post-191",
-    "type": "DEEPENS",
-    "strength": 0.4315,
-    "sourceClaimId": "graph-engineering-ai-org-c1",
-    "sourceEvidence": "헌법을 실행하는 권한과 고쳐 쓰는 권한을 분리하는 것이다.",
-    "targetEvidence": "\"방금 실수한 부분을 다음에는 실수하지 않게 구조적으로 고쳐.\" 그러면 에이전트는 틀린 답 하나만 고치지 않는다.",
-    "label": "「우리는 같은 미래를 업데이트받지 않을 것이다」은 「그래프 엔지니어링의 진짜 함의: AI는 자신의 조직 구조까지 바꾸기 시작했다」의 문제를 더 깊이 파고든다",
-    "source": "deterministic-candidate-pipeline",
-    "signals": [
-      "content",
-      "category",
-      "concept-agent"
-    ],
-    "signalDetails": {
-      "lexicalOverlap": 102,
-      "overlapTokens": [
-        "18",
-        "갈라진다",
-        "검증",
-        "것이다",
-        "결과",
-        "결과를",
-        "고쳐",
-        "고치지",
-        "골라",
-        "구매",
-        "구조",
-        "권한"
-      ],
-      "titleOverlap": [
-        "것이다",
-        "구조",
-        "시작",
-        "자신의"
-      ],
-      "sharedTags": [],
-      "sharedConcepts": [
-        "concept-agent"
-      ]
-    },
-    "typeBasis": "signals=content+category+concept-agent;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=older;lexicalOverlap=102;titleOverlap=4;challengeSignal=false",
     "status": "approved"
   },
   {
@@ -5758,41 +5889,42 @@
   },
   {
     "from": "post-185",
-    "to": "when-the-fog-lifts-islands-become-ranges",
+    "to": "the-north-star-is-not-the-brightest",
     "type": "REFRAMES",
     "strength": 0.35,
     "sourceClaimId": "post-185-c1",
-    "sourceEvidence": "잠가두는 곳이 아니라, 계속 들르게 만드는 곳.",
-    "targetEvidence": "0이라는 낱말이 없던 시절에는 아무것도 없는 자리를 셀 수 없었을 것이다.",
-    "label": "「안개가 걷히면 섬들은 산맥이 된다」은 「Fable 5 차단 사태와 한국의 오픈 소버린 AI 전략」의 주제를 다른 맥락에서 다시 바라본다",
+    "sourceEvidence": "중국 오픈웨이트 모델이 빠르게 따라오는 상황에서, 미국은 최상위 모델을 공개하는 순간 그것이 경쟁자의 학습 데이터가 된다고 느꼈을 것이다.",
+    "targetEvidence": "결국 세계 모든 나라가 비준했고 그 물질은 약 99퍼센트가 퇴출됐다.",
+    "label": "「북극성은 가장 밝은 별이 아니다」은 「Fable 5 차단 사태와 한국의 오픈 소버린 AI 전략」의 주제를 다른 맥락에서 다시 바라본다",
     "source": "deterministic-candidate-pipeline",
     "signals": [
       "content",
       "category"
     ],
     "signalDetails": {
-      "lexicalOverlap": 44,
+      "lexicalOverlap": 60,
       "overlapTokens": [
         "ai",
-        "claude",
-        "것도",
+        "것을",
         "것이다",
-        "곳이",
+        "결국",
+        "고른다",
+        "고친",
         "공개",
+        "그것이",
         "그런데",
-        "누구나",
-        "되고",
-        "만드는",
-        "많이",
-        "모든"
+        "금고가",
+        "기업과",
+        "나라가"
       ],
       "titleOverlap": [
-        "ai"
+        "ai",
+        "아니다"
       ],
       "sharedTags": [],
       "sharedConcepts": []
     },
-    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=44;titleOverlap=1;challengeSignal=false",
+    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=60;titleOverlap=2;challengeSignal=false",
     "status": "approved"
   },
   {
@@ -8062,41 +8194,41 @@
   },
   {
     "from": "post-144",
-    "to": "how-to-test-intelligence-we-cannot-remove",
+    "to": "the-north-star-is-not-the-brightest",
     "type": "REFRAMES",
     "strength": 0.35,
     "sourceClaimId": "post-144-c1",
-    "sourceEvidence": "AI가 만든 결과물도, AI가 투표하는 방식도 놀라웠고, 자율적 AI들이 USDC로 상호작용하며 무언가를 만들어냈습니다.",
-    "targetEvidence": "그 공정은 모두의 도구를 거두는 방식이었다.",
-    "label": "「벗을 수 없는 지능을 어떻게 시험할 것인가」은 「Circle in Seoul: Jeremy Allaire와의 대화」의 주제를 다른 맥락에서 다시 바라본다",
+    "sourceEvidence": "본질적으로 AI가 다른 AI와 대화하면서 결제하는 방식이며, 이 프로토콜 결제의 99%가 USDC입니다.",
+    "targetEvidence": "며칠 전 OpenAI는 초대한 기업과 연구기관에만 새 모델 GPT-Ada를 열었다.",
+    "label": "「북극성은 가장 밝은 별이 아니다」은 「Circle in Seoul: Jeremy Allaire와의 대화」의 주제를 다른 맥락에서 다시 바라본다",
     "source": "deterministic-candidate-pipeline",
     "signals": [
       "content",
       "category"
     ],
     "signalDetails": {
-      "lexicalOverlap": 26,
+      "lexicalOverlap": 35,
       "overlapTokens": [
         "10",
+        "100",
+        "99",
         "ai",
-        "ai가",
+        "openai",
         "거의",
         "것을",
-        "나올",
-        "도구를",
-        "되어",
-        "많은",
-        "모두",
-        "모든",
-        "무언가"
+        "그렇게",
+        "기업과",
+        "기회가",
+        "대화",
+        "되면"
       ],
       "titleOverlap": [
-        "어떻게"
+        "대화"
       ],
       "sharedTags": [],
       "sharedConcepts": []
     },
-    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=26;titleOverlap=1;challengeSignal=false",
+    "typeBasis": "signals=content+category;sourceCategory=탐험;targetCategory=탐험;sourceDepth=deep;targetDepth=deep;dateDirection=newer;lexicalOverlap=35;titleOverlap=1;challengeSignal=false",
     "status": "approved"
   },
   {
