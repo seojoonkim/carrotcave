@@ -1,46 +1,57 @@
 {
-  "releasedAt": "2026-12-10T06:09:47.230Z",
-  "releaseCommits": [
-    "a85c06f96736507d147a8311ef32f6433f6cc4bb",
-    "72ffdb0103d7c67e19481b5760001bb191604203"
-  ],
-  "deployment": "https://carrotcave-bvgo4vaa9-seojoonkims-projects.vercel.app",
-  "canonical": "https://carrotcave.com",
-  "items": [
+  "checkedAt": "2026-12-27T14:40:29.354Z",
+  "releaseCommit": "a6fc2193c5da9e541ec5a22080eb58877ea8aa47",
+  "deploymentUrl": "https://carrotcave-jkljbbz5b-seojoonkims-projects.vercel.app",
+  "testsPassed": 527,
+  "counts": {
+    "new": 1,
+    "updated": 0,
+    "unchanged": 2,
+    "pending": 0
+  },
+  "proofSha256": "21da10ae6c37bb07854447dfb37fec64f7844639c2b486f078b1aff0a668a667",
+  "tuples": [
     {
-      "id": 237,
-      "title": "안개가 걷히면 섬들은 산맥이 된다",
+      "telegramId": 238,
+      "exactFirstLineTitle": "북극성은 가장 밝은 별이 아니다",
+      "slug": "the-north-star-is-not-the-brightest",
+      "sourceHash": "4ca236c40378f15e984a155f1b12f32560d57a8d0541af12ba39d7cf5cbfa657",
+      "sourceHashKind": "sha256-normalized-body",
+      "result": "new",
+      "canonicalUrl": "https://carrotcave.com/posts/the-north-star-is-not-the-brightest",
+      "canonicalEnUrl": "https://carrotcave.com/en/posts/the-north-star-is-not-the-brightest",
+      "canonicalStatus": {
+        "/": 200,
+        "/en": 200
+      }
+    },
+    {
+      "telegramId": 237,
+      "exactFirstLineTitle": "안개가 걷히면 섬들은 산맥이 된다",
       "slug": "when-the-fog-lifts-islands-become-ranges",
-      "bodySha256Normalized": "f90de9f6a08dca509ddb1f95282ce60957ca966c7c515b61616f7a8078103f7e",
-      "status": "live-verified",
-      "canonical": {
+      "sourceHash": "f90de9f6a08dca509ddb1f95282ce60957ca966c7c515b61616f7a8078103f7e",
+      "sourceHashKind": "sha256-normalized-body",
+      "result": "unchanged",
+      "canonicalUrl": "https://carrotcave.com/posts/when-the-fog-lifts-islands-become-ranges",
+      "canonicalEnUrl": "https://carrotcave.com/en/posts/when-the-fog-lifts-islands-become-ranges",
+      "canonicalStatus": {
         "/": 200,
         "/en": 200
       }
     },
     {
-      "id": 236,
-      "title": "부산일과학고 1-2반 학생들은 왜 학원을 줄였는가",
+      "telegramId": 236,
+      "exactFirstLineTitle": "부산일과학고 1-2반 학생들은 왜 학원을 줄였는가",
       "slug": "busan-science-high-class-cut-private-tutoring",
-      "bodySha256Normalized": "3d45bd841413defb92ba1f026c83d01cfd079ad56e2d10df225f61e8f39c5816",
-      "status": "live-verified",
-      "canonical": {
-        "/": 200,
-        "/en": 200
-      }
-    },
-    {
-      "id": 235,
-      "title": "식지 않는 메아리",
-      "slug": "echoes-that-stay-warm",
-      "bodySha256Normalized": "037cce2d0a6dcbadeac2c6943e61b5adcab5d7449d5fe1594f24438acc73c529",
-      "status": "live-verified",
-      "canonical": {
+      "sourceHash": "3d45bd841413defb92ba1f026c83d01cfd079ad56e2d10df225f61e8f39c5816",
+      "sourceHashKind": "sha256-normalized-body",
+      "result": "unchanged",
+      "canonicalUrl": "https://carrotcave.com/posts/busan-science-high-class-cut-private-tutoring",
+      "canonicalEnUrl": "https://carrotcave.com/en/posts/busan-science-high-class-cut-private-tutoring",
+      "canonicalStatus": {
         "/": 200,
         "/en": 200
       }
     }
-  ],
-  "proofSha256": "19c0ad83cae4ae3ccef7c23eb2299942b2e65b3972c681077d8b1f9eea81503b",
-  "note": "#237 new; EN translated via local Hermes route (Codex LB 503 no_accounts); tweet card original-link fix"
+  ]
 }
